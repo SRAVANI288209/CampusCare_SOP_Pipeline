@@ -1,0 +1,16 @@
+{"ts": "2026-12-22T14:37:03.503045+00:00", "level": "INFO", "msg": "Pipeline execution started", "run_id": "exec-156505a2", "task_id": "-", "agent_id": "-", "resume": true, "already_approved": [], "require_human_review": true}
+{"ts": "2026-12-22T14:37:03.577983+00:00", "level": "INFO", "msg": "Starting task 'requirements' (attempt 1)", "run_id": "exec-156505a2", "task_id": "requirements", "agent_id": "requirements_analyst"}
+{"ts": "2026-12-22T14:37:03.619789+00:00", "level": "INFO", "msg": "Starting task 'research' (attempt 1)", "run_id": "exec-156505a2", "task_id": "research", "agent_id": "research_evidence"}
+{"ts": "2026-12-22T14:37:03.768615+00:00", "level": "INFO", "msg": "Task 'requirements' approved", "run_id": "exec-156505a2", "task_id": "requirements", "agent_id": "requirements_analyst", "duration_s": 0.0117}
+{"ts": "2026-12-22T14:37:03.814287+00:00", "level": "INFO", "msg": "Task 'research' approved", "run_id": "exec-156505a2", "task_id": "research", "agent_id": "research_evidence", "duration_s": 0.0142}
+{"ts": "2026-12-22T14:37:03.865052+00:00", "level": "INFO", "msg": "Starting task 'architect' (attempt 1)", "run_id": "exec-156505a2", "task_id": "architect", "agent_id": "sop_architect"}
+{"ts": "2026-12-22T14:37:03.940889+00:00", "level": "INFO", "msg": "Task 'architect' approved", "run_id": "exec-156505a2", "task_id": "architect", "agent_id": "sop_architect", "duration_s": 0.0122}
+{"ts": "2026-12-22T14:37:04.031063+00:00", "level": "INFO", "msg": "Starting task 'generation' (attempt 1)", "run_id": "exec-156505a2", "task_id": "generation", "agent_id": "content_generation"}
+{"ts": "2026-12-22T14:37:04.197048+00:00", "level": "INFO", "msg": "Task 'generation' approved", "run_id": "exec-156505a2", "task_id": "generation", "agent_id": "content_generation", "duration_s": 0.101}
+{"ts": "2026-12-22T14:37:04.270224+00:00", "level": "INFO", "msg": "Starting task 'safety' (attempt 1)", "run_id": "exec-156505a2", "task_id": "safety", "agent_id": "risk_safety"}
+{"ts": "2026-12-22T14:37:04.333580+00:00", "level": "INFO", "msg": "Task 'safety' approved", "run_id": "exec-156505a2", "task_id": "safety", "agent_id": "risk_safety", "duration_s": 0.0153}
+{"ts": "2026-12-22T14:37:04.385298+00:00", "level": "INFO", "msg": "Starting task 'validation' (attempt 1)", "run_id": "exec-156505a2", "task_id": "validation", "agent_id": "validation"}
+{"ts": "2026-12-22T14:37:04.581675+00:00", "level": "INFO", "msg": "Task 'validation' approved", "run_id": "exec-156505a2", "task_id": "validation", "agent_id": "validation", "duration_s": 0.1079}
+{"ts": "2026-12-22T14:37:05.084116+00:00", "level": "INFO", "msg": "Awaiting qualified human review approval", "run_id": "exec-156505a2", "task_id": "-", "agent_id": "-"}
+{"ts": "2026-12-22T14:37:50.223583+00:00", "level": "INFO", "msg": "Pipeline execution started", "run_id": "exec-156505a2", "task_id": "-", "agent_id": "-", "resume": true, "already_approved": ["architect", "generation", "requirements", "research", "safety", "validation"], "require_human_review": true}
+{"ts": "2026-12-22T14:37:50.826567+00:00", "level": "INFO", "msg": "Awaiting qualified human review approval", "run_id": "exec-156505a2", "task_id": "-", "agent_id": "-"}

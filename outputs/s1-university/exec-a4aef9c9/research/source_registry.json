@@ -1,0 +1,202 @@
+{
+  "policy_notice": "Strict Citation Policy: All AI-discovered or unverified sources remain 'unverified' until confirmed by an authorised human reviewer. AI-generated SOP content is not legal advice or clinical approval.",
+  "sources": [
+    {
+      "source_id": "SRC-WHO-MHGAP",
+      "organization": "World Health Organization",
+      "title": "mhGAP Intervention Guide for mental, neurological and substance use disorders in non-specialized health settings, Version 2.0",
+      "publication_year": "2016",
+      "publication_date": "2016",
+      "document_version": "Version 2.0",
+      "jurisdiction": "international",
+      "source_type": "guidance",
+      "provision": "TO_BE_CONFIRMED_BY_HUMAN_REVIEWER",
+      "suggested_provision": null,
+      "url": "https://www.who.int",
+      "url_is_landing_page": true,
+      "related_claims": [],
+      "status": "unverified",
+      "reviewer_name": null,
+      "verified_at": null,
+      "review_notes": null,
+      "discovered_by": "registry",
+      "legal_review_confirmed": false,
+      "legal_currency_notes": null,
+      "url_check_status": null,
+      "url_checked_at": null,
+      "notes": "Public health guidance, not law. Cite exact module/page after human verification.",
+      "flags": [
+        "UNVERIFIED: requires human verification before reliance",
+        "PROVISION_NOT_CONFIRMED: exact provision/page/paragraph missing",
+        "URL_IS_LANDING_PAGE: deep link to the exact document not recorded"
+      ]
+    },
+    {
+      "source_id": "SRC-WHO-PREVENT",
+      "organization": "World Health Organization",
+      "title": "Preventing suicide: a global imperative",
+      "publication_year": "2014",
+      "publication_date": "2014",
+      "document_version": null,
+      "jurisdiction": "international",
+      "source_type": "guidance",
+      "provision": "TO_BE_CONFIRMED_BY_HUMAN_REVIEWER",
+      "suggested_provision": null,
+      "url": "https://www.who.int",
+      "url_is_landing_page": true,
+      "related_claims": [],
+      "status": "unverified",
+      "reviewer_name": null,
+      "verified_at": null,
+      "review_notes": null,
+      "discovered_by": "registry",
+      "legal_review_confirmed": false,
+      "legal_currency_notes": null,
+      "url_check_status": null,
+      "url_checked_at": null,
+      "notes": "Public health report. Cite exact chapter/page after human verification.",
+      "flags": [
+        "UNVERIFIED: requires human verification before reliance",
+        "PROVISION_NOT_CONFIRMED: exact provision/page/paragraph missing",
+        "URL_IS_LANDING_PAGE: deep link to the exact document not recorded",
+        "VERSION_NOT_RECORDED: document version or edition not specified"
+      ]
+    },
+    {
+      "source_id": "SRC-SAMHSA-CRISIS",
+      "organization": "Substance Abuse and Mental Health Services Administration (SAMHSA)",
+      "title": "National Guidelines for Behavioral Health Crisis Care: Best Practice Toolkit",
+      "publication_year": "2020",
+      "publication_date": "2020",
+      "document_version": null,
+      "jurisdiction": "United States (illustrative best practice)",
+      "source_type": "guidance",
+      "provision": "TO_BE_CONFIRMED_BY_HUMAN_REVIEWER",
+      "suggested_provision": null,
+      "url": "https://www.samhsa.gov",
+      "url_is_landing_page": true,
+      "related_claims": [],
+      "status": "unverified",
+      "reviewer_name": null,
+      "verified_at": null,
+      "review_notes": null,
+      "discovered_by": "registry",
+      "legal_review_confirmed": false,
+      "legal_currency_notes": null,
+      "url_check_status": null,
+      "url_checked_at": null,
+      "notes": "US federal best-practice toolkit; not binding outside the US.",
+      "flags": [
+        "UNVERIFIED: requires human verification before reliance",
+        "PROVISION_NOT_CONFIRMED: exact provision/page/paragraph missing",
+        "URL_IS_LANDING_PAGE: deep link to the exact document not recorded",
+        "VERSION_NOT_RECORDED: document version or edition not specified"
+      ]
+    },
+    {
+      "source_id": "SRC-IN-MHCA2017",
+      "organization": "Government of India",
+      "title": "Mental Healthcare Act, 2017 (India)",
+      "publication_year": "2017",
+      "publication_date": "2017",
+      "document_version": null,
+      "jurisdiction": "India",
+      "source_type": "legal",
+      "provision": "TO_BE_CONFIRMED_BY_COUNSEL",
+      "suggested_provision": null,
+      "url": "https://www.indiacode.nic.in",
+      "url_is_landing_page": true,
+      "related_claims": [],
+      "status": "unverified",
+      "reviewer_name": null,
+      "verified_at": null,
+      "review_notes": null,
+      "discovered_by": "registry",
+      "legal_review_confirmed": false,
+      "legal_currency_notes": null,
+      "url_check_status": null,
+      "url_checked_at": null,
+      "notes": "Legal source. Applicability, currency/amendments, and specific sections must be confirmed by counsel. This pipeline does not state specific legal obligations.",
+      "flags": [
+        "UNVERIFIED: requires human verification before reliance",
+        "PROVISION_NOT_CONFIRMED: exact provision/page/paragraph missing",
+        "URL_IS_LANDING_PAGE: deep link to the exact document not recorded",
+        "VERSION_NOT_RECORDED: document version or edition not specified",
+        "LEGAL_REVIEW_REQUIRED: applicability, currency, amendments, and exact provision require human legal review"
+      ]
+    }
+  ],
+  "classification": {
+    "SRC-IN-MHCA2017": "recommendation_pending_verification",
+    "SRC-SAMHSA-CRISIS": "recommendation_pending_verification",
+    "SRC-WHO-MHGAP": "recommendation_pending_verification",
+    "SRC-WHO-PREVENT": "recommendation_pending_verification"
+  },
+  "flags": [
+    {
+      "source_id": "SRC-WHO-MHGAP",
+      "flag": "UNVERIFIED: requires human verification before reliance"
+    },
+    {
+      "source_id": "SRC-WHO-MHGAP",
+      "flag": "PROVISION_NOT_CONFIRMED: exact provision/page/paragraph missing"
+    },
+    {
+      "source_id": "SRC-WHO-MHGAP",
+      "flag": "URL_IS_LANDING_PAGE: deep link to the exact document not recorded"
+    },
+    {
+      "source_id": "SRC-WHO-PREVENT",
+      "flag": "UNVERIFIED: requires human verification before reliance"
+    },
+    {
+      "source_id": "SRC-WHO-PREVENT",
+      "flag": "PROVISION_NOT_CONFIRMED: exact provision/page/paragraph missing"
+    },
+    {
+      "source_id": "SRC-WHO-PREVENT",
+      "flag": "URL_IS_LANDING_PAGE: deep link to the exact document not recorded"
+    },
+    {
+      "source_id": "SRC-WHO-PREVENT",
+      "flag": "VERSION_NOT_RECORDED: document version or edition not specified"
+    },
+    {
+      "source_id": "SRC-SAMHSA-CRISIS",
+      "flag": "UNVERIFIED: requires human verification before reliance"
+    },
+    {
+      "source_id": "SRC-SAMHSA-CRISIS",
+      "flag": "PROVISION_NOT_CONFIRMED: exact provision/page/paragraph missing"
+    },
+    {
+      "source_id": "SRC-SAMHSA-CRISIS",
+      "flag": "URL_IS_LANDING_PAGE: deep link to the exact document not recorded"
+    },
+    {
+      "source_id": "SRC-SAMHSA-CRISIS",
+      "flag": "VERSION_NOT_RECORDED: document version or edition not specified"
+    },
+    {
+      "source_id": "SRC-IN-MHCA2017",
+      "flag": "UNVERIFIED: requires human verification before reliance"
+    },
+    {
+      "source_id": "SRC-IN-MHCA2017",
+      "flag": "PROVISION_NOT_CONFIRMED: exact provision/page/paragraph missing"
+    },
+    {
+      "source_id": "SRC-IN-MHCA2017",
+      "flag": "URL_IS_LANDING_PAGE: deep link to the exact document not recorded"
+    },
+    {
+      "source_id": "SRC-IN-MHCA2017",
+      "flag": "VERSION_NOT_RECORDED: document version or edition not specified"
+    },
+    {
+      "source_id": "SRC-IN-MHCA2017",
+      "flag": "LEGAL_REVIEW_REQUIRED: applicability, currency, amendments, and exact provision require human legal review"
+    }
+  ],
+  "verified_count": 0
+}

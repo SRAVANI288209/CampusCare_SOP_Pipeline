@@ -1,0 +1,47 @@
+## {{ number }}. {{ ch.title }}
+
+> Operational guidance. Requires qualified human review before use.
+
+**Purpose.** {{ ch.purpose }}
+
+### Procedure
+
+| # | Step | Owner | Human approval |
+|---|------|-------|----------------|
+{% for s in ch.steps %}
+| {{ loop.index }} | {{ s.step }} | {{ s.owner }} | {{ "Required" if s.human_approval_required else "Not required" }} |
+{% endfor %}
+
+### Decision table
+
+| Condition | Risk level | Action | Escalate to | Human decision |
+|-----------|------------|--------|-------------|----------------|
+{% for r in ch.decision_table %}
+| {{ r.condition }} | {{ r.risk_level }} | {{ r.action }} | {{ r.escalate_to }} | {{ "Required" if r.human_decision_required else "Not required" }} |
+{% endfor %}
+
+### Checklist
+
+{% for item in ch.checklist %}
+- [ ] {{ item }}
+{% endfor %}
+
+{% if ch.jurisdiction_placeholders %}
+### Open items for human confirmation
+
+{% for p in ch.jurisdiction_placeholders %}
+- {{ p }}
+{% endfor %}
+
+{% endif %}
+{% if ch.get("claims") %}
+### Claim traceability
+
+| Claim ID | Type | Claim | Sources | Verification Status | Human Review |
+|----------|------|-------|---------|---------------------|--------------|
+{% for cl in ch.claims %}
+| {{ cl.claim_id }} | {{ cl.claim_type | default("guidance") }} | {{ cl.claim_text }} | {{ cl.source_ids | join(", ") }} | {% for sid in cl.source_ids %}{{ sid }}={{ sources[sid].status | upper if sid in sources else "UNKNOWN" }}{{ "; " if not loop.last }}{% endfor %} | {{ "Required (unverified source)" if cl.requires_human_review else "Confirmed" }} |
+{% endfor %}
+
+{% endif %}
+**Sources:** {% for sid in ch.references %}{{ sid }} ({{ sources[sid].status | upper if sid in sources else "UNKNOWN" }}{% if sid in sources and sources[sid].status != "verified" %} — requires human review{% endif %}){{ ", " if not loop.last }}{% endfor %}

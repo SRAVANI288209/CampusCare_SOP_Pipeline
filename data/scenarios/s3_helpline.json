@@ -1,0 +1,10 @@
+{
+  "scenario_id": "s3-helpline",
+  "name": "Synthetic Community Listening Line",
+  "synthetic": true,
+  "organisation_type": "Volunteer-run community listening service",
+  "setting": "Phone and chat volunteers",
+  "jurisdiction": "India",
+  "roles": ["Volunteer listener", "Shift supervisor", "Programme director"],
+  "description": "Fictional volunteer service used to demonstrate jurisdiction-flagged legal placeholders."
+}

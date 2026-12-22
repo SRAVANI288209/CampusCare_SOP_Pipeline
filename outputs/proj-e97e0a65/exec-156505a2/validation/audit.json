@@ -1,0 +1,952 @@
+{
+  "execution_id": "exec-156505a2",
+  "rubric_threshold": 95.0,
+  "avg_chapter_rubric_score": 100.0,
+  "all_chapters_meet_threshold": true,
+  "validation_score": 100.0,
+  "passed": true,
+  "regen_attempts": 0,
+  "previous_snapshots_count": 0,
+  "audit_report": {
+    "auditor_provider": "mock",
+    "auditor_model": "mock-auditor-v1",
+    "approved": true,
+    "initial_verdict": "APPROVED",
+    "final_verdict": "APPROVED",
+    "recheck_rounds": 0,
+    "max_recheck_rounds": 2,
+    "rag_backend": "sqlite",
+    "qdrant_collection": "crisis_sop_evidence",
+    "vectors_indexed": 4,
+    "total_vectors_in_collection": 8,
+    "chapter_audits": [
+      {
+        "chapter_id": "purpose_scope",
+        "approved": true,
+        "verdict": "PASS",
+        "confidence": 1.0,
+        "issues": [],
+        "rag_sources": [
+          {
+            "source_id": "SRC-IN-MHCA2017",
+            "score": 0.22,
+            "title": "Mental Healthcare Act, 2017 (India)"
+          },
+          {
+            "source_id": "SRC-WHO-MHGAP",
+            "score": 0.1255,
+            "title": "mhGAP Intervention Guide for mental, neurological and substance use disorders in non-specialized health settings, Version 2.0"
+          },
+          {
+            "source_id": "SRC-SAMHSA-CRISIS",
+            "score": 0.0677,
+            "title": "National Guidelines for Behavioral Health Crisis Care: Best Practice Toolkit"
+          }
+        ]
+      },
+      {
+        "chapter_id": "roles",
+        "approved": true,
+        "verdict": "PASS",
+        "confidence": 1.0,
+        "issues": [],
+        "rag_sources": [
+          {
+            "source_id": "SRC-WHO-MHGAP",
+            "score": 0.1765,
+            "title": "mhGAP Intervention Guide for mental, neurological and substance use disorders in non-specialized health settings, Version 2.0"
+          },
+          {
+            "source_id": "SRC-SAMHSA-CRISIS",
+            "score": 0.1349,
+            "title": "National Guidelines for Behavioral Health Crisis Care: Best Practice Toolkit"
+          },
+          {
+            "source_id": "SRC-IN-MHCA2017",
+            "score": 0.1191,
+            "title": "Mental Healthcare Act, 2017 (India)"
+          }
+        ]
+      },
+      {
+        "chapter_id": "recognition",
+        "approved": true,
+        "verdict": "PASS",
+        "confidence": 1.0,
+        "issues": [],
+        "rag_sources": [
+          {
+            "source_id": "SRC-IN-MHCA2017",
+            "score": 0.0541,
+            "title": "Mental Healthcare Act, 2017 (India)"
+          },
+          {
+            "source_id": "SRC-WHO-MHGAP",
+            "score": 0.0286,
+            "title": "mhGAP Intervention Guide for mental, neurological and substance use disorders in non-specialized health settings, Version 2.0"
+          },
+          {
+            "source_id": "SRC-SAMHSA-CRISIS",
+            "score": -0.0068,
+            "title": "National Guidelines for Behavioral Health Crisis Care: Best Practice Toolkit"
+          }
+        ]
+      },
+      {
+        "chapter_id": "triage",
+        "approved": true,
+        "verdict": "PASS",
+        "confidence": 1.0,
+        "issues": [],
+        "rag_sources": [
+          {
+            "source_id": "SRC-SAMHSA-CRISIS",
+            "score": 0.162,
+            "title": "National Guidelines for Behavioral Health Crisis Care: Best Practice Toolkit"
+          },
+          {
+            "source_id": "SRC-IN-MHCA2017",
+            "score": 0.1389,
+            "title": "Mental Healthcare Act, 2017 (India)"
+          },
+          {
+            "source_id": "SRC-WHO-PREVENT",
+            "score": 0.039,
+            "title": "Preventing suicide: a global imperative"
+          }
+        ]
+      },
+      {
+        "chapter_id": "escalation",
+        "approved": true,
+        "verdict": "PASS",
+        "confidence": 1.0,
+        "issues": [],
+        "rag_sources": [
+          {
+            "source_id": "SRC-WHO-MHGAP",
+            "score": 0.1488,
+            "title": "mhGAP Intervention Guide for mental, neurological and substance use disorders in non-specialized health settings, Version 2.0"
+          },
+          {
+            "source_id": "SRC-IN-MHCA2017",
+            "score": 0.1406,
+            "title": "Mental Healthcare Act, 2017 (India)"
+          },
+          {
+            "source_id": "SRC-SAMHSA-CRISIS",
+            "score": 0.1181,
+            "title": "National Guidelines for Behavioral Health Crisis Care: Best Practice Toolkit"
+          }
+        ]
+      },
+      {
+        "chapter_id": "handoff",
+        "approved": true,
+        "verdict": "PASS",
+        "confidence": 1.0,
+        "issues": [],
+        "rag_sources": [
+          {
+            "source_id": "SRC-IN-MHCA2017",
+            "score": 0.1741,
+            "title": "Mental Healthcare Act, 2017 (India)"
+          },
+          {
+            "source_id": "SRC-SAMHSA-CRISIS",
+            "score": 0.0803,
+            "title": "National Guidelines for Behavioral Health Crisis Care: Best Practice Toolkit"
+          },
+          {
+            "source_id": "SRC-WHO-MHGAP",
+            "score": 0.0638,
+            "title": "mhGAP Intervention Guide for mental, neurological and substance use disorders in non-specialized health settings, Version 2.0"
+          }
+        ]
+      },
+      {
+        "chapter_id": "privacy",
+        "approved": true,
+        "verdict": "PASS",
+        "confidence": 1.0,
+        "issues": [],
+        "rag_sources": [
+          {
+            "source_id": "SRC-SAMHSA-CRISIS",
+            "score": -0.0077,
+            "title": "National Guidelines for Behavioral Health Crisis Care: Best Practice Toolkit"
+          },
+          {
+            "source_id": "SRC-IN-MHCA2017",
+            "score": -0.023,
+            "title": "Mental Healthcare Act, 2017 (India)"
+          },
+          {
+            "source_id": "SRC-WHO-MHGAP",
+            "score": -0.0569,
+            "title": "mhGAP Intervention Guide for mental, neurological and substance use disorders in non-specialized health settings, Version 2.0"
+          }
+        ]
+      },
+      {
+        "chapter_id": "review",
+        "approved": true,
+        "verdict": "PASS",
+        "confidence": 1.0,
+        "issues": [],
+        "rag_sources": [
+          {
+            "source_id": "SRC-IN-MHCA2017",
+            "score": 0.0929,
+            "title": "Mental Healthcare Act, 2017 (India)"
+          },
+          {
+            "source_id": "SRC-WHO-MHGAP",
+            "score": 0.0721,
+            "title": "mhGAP Intervention Guide for mental, neurological and substance use disorders in non-specialized health settings, Version 2.0"
+          },
+          {
+            "source_id": "SRC-SAMHSA-CRISIS",
+            "score": 0.0124,
+            "title": "National Guidelines for Behavioral Health Crisis Care: Best Practice Toolkit"
+          }
+        ]
+      }
+    ],
+    "rounds": [
+      {
+        "round": 0,
+        "approved": true,
+        "chapters_checked": 8,
+        "chapters_passed": 8,
+        "flagged_chapter_ids": [],
+        "results": [
+          {
+            "chapter_id": "purpose_scope",
+            "approved": true,
+            "verdict": "PASS",
+            "confidence": 1.0,
+            "issues": [],
+            "rag_sources": [
+              {
+                "source_id": "SRC-IN-MHCA2017",
+                "score": 0.22,
+                "title": "Mental Healthcare Act, 2017 (India)"
+              },
+              {
+                "source_id": "SRC-WHO-MHGAP",
+                "score": 0.1255,
+                "title": "mhGAP Intervention Guide for mental, neurological and substance use disorders in non-specialized health settings, Version 2.0"
+              },
+              {
+                "source_id": "SRC-SAMHSA-CRISIS",
+                "score": 0.0677,
+                "title": "National Guidelines for Behavioral Health Crisis Care: Best Practice Toolkit"
+              }
+            ]
+          },
+          {
+            "chapter_id": "roles",
+            "approved": true,
+            "verdict": "PASS",
+            "confidence": 1.0,
+            "issues": [],
+            "rag_sources": [
+              {
+                "source_id": "SRC-WHO-MHGAP",
+                "score": 0.1765,
+                "title": "mhGAP Intervention Guide for mental, neurological and substance use disorders in non-specialized health settings, Version 2.0"
+              },
+              {
+                "source_id": "SRC-SAMHSA-CRISIS",
+                "score": 0.1349,
+                "title": "National Guidelines for Behavioral Health Crisis Care: Best Practice Toolkit"
+              },
+              {
+                "source_id": "SRC-IN-MHCA2017",
+                "score": 0.1191,
+                "title": "Mental Healthcare Act, 2017 (India)"
+              }
+            ]
+          },
+          {
+            "chapter_id": "recognition",
+            "approved": true,
+            "verdict": "PASS",
+            "confidence": 1.0,
+            "issues": [],
+            "rag_sources": [
+              {
+                "source_id": "SRC-IN-MHCA2017",
+                "score": 0.0541,
+                "title": "Mental Healthcare Act, 2017 (India)"
+              },
+              {
+                "source_id": "SRC-WHO-MHGAP",
+                "score": 0.0286,
+                "title": "mhGAP Intervention Guide for mental, neurological and substance use disorders in non-specialized health settings, Version 2.0"
+              },
+              {
+                "source_id": "SRC-SAMHSA-CRISIS",
+                "score": -0.0068,
+                "title": "National Guidelines for Behavioral Health Crisis Care: Best Practice Toolkit"
+              }
+            ]
+          },
+          {
+            "chapter_id": "triage",
+            "approved": true,
+            "verdict": "PASS",
+            "confidence": 1.0,
+            "issues": [],
+            "rag_sources": [
+              {
+                "source_id": "SRC-SAMHSA-CRISIS",
+                "score": 0.162,
+                "title": "National Guidelines for Behavioral Health Crisis Care: Best Practice Toolkit"
+              },
+              {
+                "source_id": "SRC-IN-MHCA2017",
+                "score": 0.1389,
+                "title": "Mental Healthcare Act, 2017 (India)"
+              },
+              {
+                "source_id": "SRC-WHO-PREVENT",
+                "score": 0.039,
+                "title": "Preventing suicide: a global imperative"
+              }
+            ]
+          },
+          {
+            "chapter_id": "escalation",
+            "approved": true,
+            "verdict": "PASS",
+            "confidence": 1.0,
+            "issues": [],
+            "rag_sources": [
+              {
+                "source_id": "SRC-WHO-MHGAP",
+                "score": 0.1488,
+                "title": "mhGAP Intervention Guide for mental, neurological and substance use disorders in non-specialized health settings, Version 2.0"
+              },
+              {
+                "source_id": "SRC-IN-MHCA2017",
+                "score": 0.1406,
+                "title": "Mental Healthcare Act, 2017 (India)"
+              },
+              {
+                "source_id": "SRC-SAMHSA-CRISIS",
+                "score": 0.1181,
+                "title": "National Guidelines for Behavioral Health Crisis Care: Best Practice Toolkit"
+              }
+            ]
+          },
+          {
+            "chapter_id": "handoff",
+            "approved": true,
+            "verdict": "PASS",
+            "confidence": 1.0,
+            "issues": [],
+            "rag_sources": [
+              {
+                "source_id": "SRC-IN-MHCA2017",
+                "score": 0.1741,
+                "title": "Mental Healthcare Act, 2017 (India)"
+              },
+              {
+                "source_id": "SRC-SAMHSA-CRISIS",
+                "score": 0.0803,
+                "title": "National Guidelines for Behavioral Health Crisis Care: Best Practice Toolkit"
+              },
+              {
+                "source_id": "SRC-WHO-MHGAP",
+                "score": 0.0638,
+                "title": "mhGAP Intervention Guide for mental, neurological and substance use disorders in non-specialized health settings, Version 2.0"
+              }
+            ]
+          },
+          {
+            "chapter_id": "privacy",
+            "approved": true,
+            "verdict": "PASS",
+            "confidence": 1.0,
+            "issues": [],
+            "rag_sources": [
+              {
+                "source_id": "SRC-SAMHSA-CRISIS",
+                "score": -0.0077,
+                "title": "National Guidelines for Behavioral Health Crisis Care: Best Practice Toolkit"
+              },
+              {
+                "source_id": "SRC-IN-MHCA2017",
+                "score": -0.023,
+                "title": "Mental Healthcare Act, 2017 (India)"
+              },
+              {
+                "source_id": "SRC-WHO-MHGAP",
+                "score": -0.0569,
+                "title": "mhGAP Intervention Guide for mental, neurological and substance use disorders in non-specialized health settings, Version 2.0"
+              }
+            ]
+          },
+          {
+            "chapter_id": "review",
+            "approved": true,
+            "verdict": "PASS",
+            "confidence": 1.0,
+            "issues": [],
+            "rag_sources": [
+              {
+                "source_id": "SRC-IN-MHCA2017",
+                "score": 0.0929,
+                "title": "Mental Healthcare Act, 2017 (India)"
+              },
+              {
+                "source_id": "SRC-WHO-MHGAP",
+                "score": 0.0721,
+                "title": "mhGAP Intervention Guide for mental, neurological and substance use disorders in non-specialized health settings, Version 2.0"
+              },
+              {
+                "source_id": "SRC-SAMHSA-CRISIS",
+                "score": 0.0124,
+                "title": "National Guidelines for Behavioral Health Crisis Care: Best Practice Toolkit"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "rubric_threshold": 95.0,
+    "avg_chapter_rubric_score": 100.0,
+    "all_chapters_meet_threshold": true,
+    "regen_attempts": 0
+  },
+  "rubric_results": [
+    {
+      "chapter_id": "purpose_scope",
+      "title": "Purpose, Scope and Limitations",
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "errors": [],
+      "criteria": [
+        {
+          "name": "Schema & Metadata",
+          "score": 15.0,
+          "max_score": 15.0,
+          "passed": true,
+          "note": "All required fields present"
+        },
+        {
+          "name": "Purpose Clarity",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "Purpose length: 267 chars"
+        },
+        {
+          "name": "Procedure Steps & Ownership",
+          "score": 20.0,
+          "max_score": 20.0,
+          "passed": true,
+          "note": "4 valid step(s) with owners"
+        },
+        {
+          "name": "Decision Table & Risk Coverage",
+          "score": 20.0,
+          "max_score": 20.0,
+          "passed": true,
+          "note": "2 valid decision row(s)"
+        },
+        {
+          "name": "Actionable Checklist",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "4 checklist item(s)"
+        },
+        {
+          "name": "Human Review Safeguard",
+          "score": 15.0,
+          "max_score": 15.0,
+          "passed": true,
+          "note": "human_review_required=true"
+        },
+        {
+          "name": "Citation Grounding",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "2 grounded source reference(s)"
+        }
+      ]
+    },
+    {
+      "chapter_id": "roles",
+      "title": "Roles and Responsibilities",
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "errors": [],
+      "criteria": [
+        {
+          "name": "Schema & Metadata",
+          "score": 15.0,
+          "max_score": 15.0,
+          "passed": true,
+          "note": "All required fields present"
+        },
+        {
+          "name": "Purpose Clarity",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "Purpose length: 94 chars"
+        },
+        {
+          "name": "Procedure Steps & Ownership",
+          "score": 20.0,
+          "max_score": 20.0,
+          "passed": true,
+          "note": "4 valid step(s) with owners"
+        },
+        {
+          "name": "Decision Table & Risk Coverage",
+          "score": 20.0,
+          "max_score": 20.0,
+          "passed": true,
+          "note": "2 valid decision row(s)"
+        },
+        {
+          "name": "Actionable Checklist",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "3 checklist item(s)"
+        },
+        {
+          "name": "Human Review Safeguard",
+          "score": 15.0,
+          "max_score": 15.0,
+          "passed": true,
+          "note": "human_review_required=true"
+        },
+        {
+          "name": "Citation Grounding",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "1 grounded source reference(s)"
+        }
+      ]
+    },
+    {
+      "chapter_id": "recognition",
+      "title": "Recognising and Reporting Concerns",
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "errors": [],
+      "criteria": [
+        {
+          "name": "Schema & Metadata",
+          "score": 15.0,
+          "max_score": 15.0,
+          "passed": true,
+          "note": "All required fields present"
+        },
+        {
+          "name": "Purpose Clarity",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "Purpose length: 104 chars"
+        },
+        {
+          "name": "Procedure Steps & Ownership",
+          "score": 20.0,
+          "max_score": 20.0,
+          "passed": true,
+          "note": "4 valid step(s) with owners"
+        },
+        {
+          "name": "Decision Table & Risk Coverage",
+          "score": 20.0,
+          "max_score": 20.0,
+          "passed": true,
+          "note": "3 valid decision row(s)"
+        },
+        {
+          "name": "Actionable Checklist",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "3 checklist item(s)"
+        },
+        {
+          "name": "Human Review Safeguard",
+          "score": 15.0,
+          "max_score": 15.0,
+          "passed": true,
+          "note": "human_review_required=true"
+        },
+        {
+          "name": "Citation Grounding",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "2 grounded source reference(s)"
+        }
+      ]
+    },
+    {
+      "chapter_id": "triage",
+      "title": "Initial Triage and Risk-Level Decision Points",
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "errors": [],
+      "criteria": [
+        {
+          "name": "Schema & Metadata",
+          "score": 15.0,
+          "max_score": 15.0,
+          "passed": true,
+          "note": "All required fields present"
+        },
+        {
+          "name": "Purpose Clarity",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "Purpose length: 127 chars"
+        },
+        {
+          "name": "Procedure Steps & Ownership",
+          "score": 20.0,
+          "max_score": 20.0,
+          "passed": true,
+          "note": "4 valid step(s) with owners"
+        },
+        {
+          "name": "Decision Table & Risk Coverage",
+          "score": 20.0,
+          "max_score": 20.0,
+          "passed": true,
+          "note": "4 valid decision row(s)"
+        },
+        {
+          "name": "Actionable Checklist",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "3 checklist item(s)"
+        },
+        {
+          "name": "Human Review Safeguard",
+          "score": 15.0,
+          "max_score": 15.0,
+          "passed": true,
+          "note": "human_review_required=true"
+        },
+        {
+          "name": "Citation Grounding",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "3 grounded source reference(s)"
+        }
+      ]
+    },
+    {
+      "chapter_id": "escalation",
+      "title": "Escalation Pathways",
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "errors": [],
+      "criteria": [
+        {
+          "name": "Schema & Metadata",
+          "score": 15.0,
+          "max_score": 15.0,
+          "passed": true,
+          "note": "All required fields present"
+        },
+        {
+          "name": "Purpose Clarity",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "Purpose length: 88 chars"
+        },
+        {
+          "name": "Procedure Steps & Ownership",
+          "score": 20.0,
+          "max_score": 20.0,
+          "passed": true,
+          "note": "5 valid step(s) with owners"
+        },
+        {
+          "name": "Decision Table & Risk Coverage",
+          "score": 20.0,
+          "max_score": 20.0,
+          "passed": true,
+          "note": "3 valid decision row(s)"
+        },
+        {
+          "name": "Actionable Checklist",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "3 checklist item(s)"
+        },
+        {
+          "name": "Human Review Safeguard",
+          "score": 15.0,
+          "max_score": 15.0,
+          "passed": true,
+          "note": "human_review_required=true"
+        },
+        {
+          "name": "Citation Grounding",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "2 grounded source reference(s)"
+        }
+      ]
+    },
+    {
+      "chapter_id": "handoff",
+      "title": "Documentation and Handoff",
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "errors": [],
+      "criteria": [
+        {
+          "name": "Schema & Metadata",
+          "score": 15.0,
+          "max_score": 15.0,
+          "passed": true,
+          "note": "All required fields present"
+        },
+        {
+          "name": "Purpose Clarity",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "Purpose length: 108 chars"
+        },
+        {
+          "name": "Procedure Steps & Ownership",
+          "score": 20.0,
+          "max_score": 20.0,
+          "passed": true,
+          "note": "4 valid step(s) with owners"
+        },
+        {
+          "name": "Decision Table & Risk Coverage",
+          "score": 20.0,
+          "max_score": 20.0,
+          "passed": true,
+          "note": "2 valid decision row(s)"
+        },
+        {
+          "name": "Actionable Checklist",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "4 checklist item(s)"
+        },
+        {
+          "name": "Human Review Safeguard",
+          "score": 15.0,
+          "max_score": 15.0,
+          "passed": true,
+          "note": "human_review_required=true"
+        },
+        {
+          "name": "Citation Grounding",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "1 grounded source reference(s)"
+        }
+      ]
+    },
+    {
+      "chapter_id": "privacy",
+      "title": "Privacy and Confidentiality",
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "errors": [],
+      "criteria": [
+        {
+          "name": "Schema & Metadata",
+          "score": 15.0,
+          "max_score": 15.0,
+          "passed": true,
+          "note": "All required fields present"
+        },
+        {
+          "name": "Purpose Clarity",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "Purpose length: 81 chars"
+        },
+        {
+          "name": "Procedure Steps & Ownership",
+          "score": 20.0,
+          "max_score": 20.0,
+          "passed": true,
+          "note": "3 valid step(s) with owners"
+        },
+        {
+          "name": "Decision Table & Risk Coverage",
+          "score": 20.0,
+          "max_score": 20.0,
+          "passed": true,
+          "note": "2 valid decision row(s)"
+        },
+        {
+          "name": "Actionable Checklist",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "3 checklist item(s)"
+        },
+        {
+          "name": "Human Review Safeguard",
+          "score": 15.0,
+          "max_score": 15.0,
+          "passed": true,
+          "note": "human_review_required=true"
+        },
+        {
+          "name": "Citation Grounding",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "2 grounded source reference(s)"
+        }
+      ]
+    },
+    {
+      "chapter_id": "review",
+      "title": "Human Review, Training and Continuous Improvement",
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "errors": [],
+      "criteria": [
+        {
+          "name": "Schema & Metadata",
+          "score": 15.0,
+          "max_score": 15.0,
+          "passed": true,
+          "note": "All required fields present"
+        },
+        {
+          "name": "Purpose Clarity",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "Purpose length: 91 chars"
+        },
+        {
+          "name": "Procedure Steps & Ownership",
+          "score": 20.0,
+          "max_score": 20.0,
+          "passed": true,
+          "note": "4 valid step(s) with owners"
+        },
+        {
+          "name": "Decision Table & Risk Coverage",
+          "score": 20.0,
+          "max_score": 20.0,
+          "passed": true,
+          "note": "2 valid decision row(s)"
+        },
+        {
+          "name": "Actionable Checklist",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "4 checklist item(s)"
+        },
+        {
+          "name": "Human Review Safeguard",
+          "score": 15.0,
+          "max_score": 15.0,
+          "passed": true,
+          "note": "human_review_required=true"
+        },
+        {
+          "name": "Citation Grounding",
+          "score": 10.0,
+          "max_score": 10.0,
+          "passed": true,
+          "note": "3 grounded source reference(s)"
+        }
+      ]
+    }
+  ],
+  "safety_flags": [],
+  "citation_problems": [],
+  "citation_warnings": [
+    "[purpose_scope] cites UNVERIFIED source 'SRC-WHO-MHGAP' (status=unverified): claims require human review before reliance",
+    "[purpose_scope] source 'SRC-WHO-MHGAP' uses a homepage/landing URL rather than a direct deep document URL",
+    "[purpose_scope] source 'SRC-WHO-MHGAP' lacks a confirmed exact provision, section, chapter, or page",
+    "[purpose_scope] cites UNVERIFIED source 'SRC-WHO-PREVENT' (status=unverified): claims require human review before reliance",
+    "[purpose_scope] source 'SRC-WHO-PREVENT' uses a homepage/landing URL rather than a direct deep document URL",
+    "[purpose_scope] source 'SRC-WHO-PREVENT' lacks a confirmed exact provision, section, chapter, or page",
+    "[roles] cites UNVERIFIED source 'SRC-WHO-MHGAP' (status=unverified): claims require human review before reliance",
+    "[roles] source 'SRC-WHO-MHGAP' uses a homepage/landing URL rather than a direct deep document URL",
+    "[roles] source 'SRC-WHO-MHGAP' lacks a confirmed exact provision, section, chapter, or page",
+    "[recognition] cites UNVERIFIED source 'SRC-WHO-MHGAP' (status=unverified): claims require human review before reliance",
+    "[recognition] source 'SRC-WHO-MHGAP' uses a homepage/landing URL rather than a direct deep document URL",
+    "[recognition] source 'SRC-WHO-MHGAP' lacks a confirmed exact provision, section, chapter, or page",
+    "[recognition] cites UNVERIFIED source 'SRC-WHO-PREVENT' (status=unverified): claims require human review before reliance",
+    "[recognition] source 'SRC-WHO-PREVENT' uses a homepage/landing URL rather than a direct deep document URL",
+    "[recognition] source 'SRC-WHO-PREVENT' lacks a confirmed exact provision, section, chapter, or page",
+    "[triage] cites UNVERIFIED source 'SRC-WHO-MHGAP' (status=unverified): claims require human review before reliance",
+    "[triage] source 'SRC-WHO-MHGAP' uses a homepage/landing URL rather than a direct deep document URL",
+    "[triage] source 'SRC-WHO-MHGAP' lacks a confirmed exact provision, section, chapter, or page",
+    "[triage] cites UNVERIFIED source 'SRC-WHO-PREVENT' (status=unverified): claims require human review before reliance",
+    "[triage] source 'SRC-WHO-PREVENT' uses a homepage/landing URL rather than a direct deep document URL",
+    "[triage] source 'SRC-WHO-PREVENT' lacks a confirmed exact provision, section, chapter, or page",
+    "[triage] cites UNVERIFIED source 'SRC-SAMHSA-CRISIS' (status=unverified): claims require human review before reliance",
+    "[triage] source 'SRC-SAMHSA-CRISIS' uses a homepage/landing URL rather than a direct deep document URL",
+    "[triage] source 'SRC-SAMHSA-CRISIS' lacks a confirmed exact provision, section, chapter, or page",
+    "[escalation] cites UNVERIFIED source 'SRC-WHO-MHGAP' (status=unverified): claims require human review before reliance",
+    "[escalation] source 'SRC-WHO-MHGAP' uses a homepage/landing URL rather than a direct deep document URL",
+    "[escalation] source 'SRC-WHO-MHGAP' lacks a confirmed exact provision, section, chapter, or page",
+    "[escalation] cites UNVERIFIED source 'SRC-SAMHSA-CRISIS' (status=unverified): claims require human review before reliance",
+    "[escalation] source 'SRC-SAMHSA-CRISIS' uses a homepage/landing URL rather than a direct deep document URL",
+    "[escalation] source 'SRC-SAMHSA-CRISIS' lacks a confirmed exact provision, section, chapter, or page",
+    "[handoff] cites UNVERIFIED source 'SRC-WHO-MHGAP' (status=unverified): claims require human review before reliance",
+    "[handoff] source 'SRC-WHO-MHGAP' uses a homepage/landing URL rather than a direct deep document URL",
+    "[handoff] source 'SRC-WHO-MHGAP' lacks a confirmed exact provision, section, chapter, or page",
+    "[privacy] cites UNVERIFIED source 'SRC-WHO-MHGAP' (status=unverified): claims require human review before reliance",
+    "[privacy] source 'SRC-WHO-MHGAP' uses a homepage/landing URL rather than a direct deep document URL",
+    "[privacy] source 'SRC-WHO-MHGAP' lacks a confirmed exact provision, section, chapter, or page",
+    "[privacy] cites UNVERIFIED source 'SRC-WHO-PREVENT' (status=unverified): claims require human review before reliance",
+    "[privacy] source 'SRC-WHO-PREVENT' uses a homepage/landing URL rather than a direct deep document URL",
+    "[privacy] source 'SRC-WHO-PREVENT' lacks a confirmed exact provision, section, chapter, or page",
+    "[review] cites UNVERIFIED source 'SRC-WHO-MHGAP' (status=unverified): claims require human review before reliance",
+    "[review] source 'SRC-WHO-MHGAP' uses a homepage/landing URL rather than a direct deep document URL",
+    "[review] source 'SRC-WHO-MHGAP' lacks a confirmed exact provision, section, chapter, or page",
+    "[review] cites UNVERIFIED source 'SRC-WHO-PREVENT' (status=unverified): claims require human review before reliance",
+    "[review] source 'SRC-WHO-PREVENT' uses a homepage/landing URL rather than a direct deep document URL",
+    "[review] source 'SRC-WHO-PREVENT' lacks a confirmed exact provision, section, chapter, or page",
+    "[review] cites UNVERIFIED source 'SRC-SAMHSA-CRISIS' (status=unverified): claims require human review before reliance",
+    "[review] source 'SRC-SAMHSA-CRISIS' uses a homepage/landing URL rather than a direct deep document URL",
+    "[review] source 'SRC-SAMHSA-CRISIS' lacks a confirmed exact provision, section, chapter, or page"
+  ],
+  "contradictions": [],
+  "disclaimer": "AI-generated SOP content is not legal advice or clinical approval."
+}

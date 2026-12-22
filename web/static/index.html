@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crisis SOP Pipeline</title>
+<style>
+:root{
+  --bg:#f2f5f6; --panel:#ffffff; --ink:#17232b; --muted:#5d6e78; --line:#d9e1e5;
+  --accent:#1c6b66; --accent-ink:#ffffff;
+  --ok:#1d6b45; --ok-bg:#e0f1e8; --warn:#8a5a0b; --warn-bg:#fbefd3; --bad:#a3392b; --bad-bg:#f8dfdb; --idle:#5d6e78; --idle-bg:#e8edf0;
+  --serif: ui-serif,"New York",Charter,Georgia,serif; --sans: system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#11181d; --panel:#192127; --ink:#e6edf0; --muted:#93a4ad; --line:#2b3841; --accent:#4cb3ab; --accent-ink:#0b1a19;
+    --ok:#6fd1a0; --ok-bg:#16382a; --warn:#e8bd6a; --warn-bg:#3a2f14; --bad:#f09a8c; --bad-bg:#40221d; --idle:#93a4ad; --idle-bg:#222d34; }
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.25;margin:0}
+button,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.notice{background:var(--warn-bg);color:var(--warn);padding:8px 20px;font-size:13px;border-bottom:1px solid var(--line)}
+header{padding:18px 20px 0}
+header h1{font-size:24px}
+header p{margin:2px 0 0;color:var(--muted)}
+.layout{display:grid;grid-template-columns:320px minmax(0,1fr);gap:20px;padding:18px 20px 40px;align-items:start}
+@media (max-width:860px){.layout{grid-template-columns:1fr}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px}
+.panel+.panel{margin-top:16px}
+label{display:block;font-size:13px;color:var(--muted);margin:12px 0 4px}
+select,textarea{width:100%;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--bg)}
+textarea{min-height:90px;font-family:ui-monospace,Menlo,monospace;font-size:12px}
+.row{display:flex;gap:8px;align-items:center;margin-top:12px}
+.check{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--ink);margin:10px 0 0}
+.check input{width:auto}
+button{cursor:pointer;border:1px solid var(--line);background:var(--panel);border-radius:6px;padding:8px 14px}
+button.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:600;width:100%;margin-top:14px}
+button:disabled{opacity:.55;cursor:default}
+.msg{color:var(--bad);font-size:13px;margin-top:8px;min-height:18px}
+.runs{list-style:none;margin:8px 0 0;padding:0;max-height:280px;overflow:auto}
+.runs li button{width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:9px 4px;display:flex;justify-content:space-between;gap:8px;background:none}
+.runs li button[aria-current=true]{background:var(--idle-bg)}
+.pill{display:inline-block;border-radius:999px;padding:1px 9px;font-size:12px;white-space:nowrap}
+.APPROVED,.COMPLETED{background:var(--ok-bg);color:var(--ok)}
+.FAILED{background:var(--bad-bg);color:var(--bad)}
+.IN_PROGRESS,.ASSIGNED,.REVIEW,.RUNNING{background:var(--warn-bg);color:var(--warn)}
+.PENDING{background:var(--idle-bg);color:var(--idle)}
+.head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-start}
+.head h2{font-size:22px}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin:14px 0 6px}
+.stats div span{display:block;font-size:12px;color:var(--muted)}
+.stats div b{font-size:18px;font-weight:600}
+.bar{height:6px;background:var(--idle-bg);border-radius:3px;overflow:hidden;margin:10px 0 4px}
+.bar i{display:block;height:100%;background:var(--accent);transition:width .4s}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:18px 0 14px;flex-wrap:wrap}
+.tabs button{border:0;border-bottom:2px solid transparent;border-radius:0;background:none;padding:8px 12px;color:var(--muted)}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
+.flow{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(170px,1fr);gap:12px;overflow-x:auto;padding-bottom:6px}
+.stage{display:flex;flex-direction:column;gap:10px}
+.stage h3{font-family:var(--sans);font-size:12px;font-weight:600;color:var(--muted)}
+.task{border:1px solid var(--line);border-left-width:4px;border-radius:6px;padding:9px 10px;background:var(--bg)}
+.task.APPROVED{border-left-color:var(--ok)} .task.FAILED{border-left-color:var(--bad)}
+.task.IN_PROGRESS,.task.ASSIGNED,.task.REVIEW{border-left-color:var(--warn)} .task.PENDING{border-left-color:var(--idle)}
+.task b{display:block;font-size:14px}
+.task small{display:block;color:var(--muted);font-size:12px;margin:2px 0 6px}
+.alert{background:var(--bad-bg);color:var(--bad);border-radius:6px;padding:10px 12px;margin-top:14px;font-size:14px}
+.doc{max-width:900px}
+.doc h1{font-size:24px;margin:8px 0}.doc h2{font-size:19px;margin:22px 0 6px}.doc h3{font-size:15px;margin:14px 0 4px;font-family:var(--sans)}
+.doc p{margin:6px 0;max-width:75ch}.doc ul{margin:2px 0;padding-left:20px}
+.doc blockquote{margin:8px 0;padding:6px 12px;border-left:3px solid var(--warn);background:var(--warn-bg);color:var(--warn);font-size:14px}
+.doc hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+.tw{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font-size:13px;min-width:100%}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--idle-bg)}
+code,pre{font-family:ui-monospace,Menlo,monospace;font-size:12px}
+pre{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:10px;overflow:auto;white-space:pre-wrap;max-height:320px}
+details{border:1px solid var(--line);border-radius:6px;padding:8px 10px;margin-bottom:8px}
+summary{cursor:pointer}
+.empty{color:var(--muted);padding:30px 0}
+</style>
+</head>
+<body>
+<div class="notice">Draft guidance for qualified human review. Not an emergency service. Synthetic scenarios only. Never enter real personal data.</div>
+<header>
+  <h1>Crisis SOP Pipeline</h1>
+  <p>Draft a crisis response procedure, watch each agent work, and review the result.</p>
+</header>
+<main class="layout">
+  <aside>
+    <section class="panel" aria-labelledby="newrun">
+      <h2 id="newrun" style="font-size:17px">New run</h2>
+      <label for="scn">Scenario</label>
+      <select id="scn"></select>
+      <details style="margin-top:12px"><summary>Use my own scenario (JSON)</summary>
+        <textarea id="custom" spellcheck="false" placeholder='{"scenario_id":"my-1","name":"Fictional Org","synthetic":true,"organisation_type":"...","jurisdiction":"UNSPECIFIED","roles":["Frontline","Lead","Senior"]}'></textarea>
+      </details>
+      <label for="prov">AI provider</label>
+      <select id="prov"><option value="mock">Mock (offline, no key needed)</option><option value="gemini">Gemini API (needs GEMINI_API_KEY)</option></select>
+      <label class="check"><input type="checkbox" id="tests"> Run the test suite as part of the pipeline</label>
+      <button class="primary" id="go">Start run</button>
+      <div class="msg" id="msg" role="alert"></div>
+    </section>
+    <section class="panel" aria-labelledby="past">
+      <h2 id="past" style="font-size:17px">Past runs</h2>
+      <ul class="runs" id="runs"></ul>
+    </section>
+  </aside>
+  <section class="panel" id="detail" aria-live="polite">
+    <div class="empty">Pick a scenario and choose Start run, or open a past run.</div>
+  </section>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+let cur = null, tab = 'tasks', timer = null, last = null;
+
+async function api(p, o) {
+  const r = await fetch(p, o);
+  const ct = r.headers.get('content-type') || '';
+  const data = ct.includes('json') ? await r.json() : await r.text();
+  if (!r.ok) throw new Error((data && data.error) || r.statusText);
+  return data;
+}
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+
+function md(src) {
+  const inl = s => esc(s).replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');
+  const L = src.split('\n'); let o = '', i = 0, m;
+  while (i < L.length) {
+    const l = L[i];
+    if (l.startsWith('```')) { const b = []; i++; while (i < L.length && !L[i].startsWith('```')) b.push(L[i++]); i++; o += '<pre>' + esc(b.join('\n')) + '</pre>'; continue; }
+    if (l.startsWith('|')) {
+      const rows = []; while (i < L.length && L[i].startsWith('|')) rows.push(L[i++]);
+      o += '<div class="tw"><table>';
+      rows.forEach((r, k) => { if (k === 1) return; const t = k === 0 ? 'th' : 'td';
+        o += '<tr>' + r.split('|').slice(1,-1).map(c => `<${t}>${inl(c.trim())}</${t}>`).join('') + '</tr>'; });
+      o += '</table></div>'; continue;
+    }
+    if ((m = l.match(/^(#{1,4}) (.*)/))) o += `<h${m[1].length}>${inl(m[2])}</h${m[1].length}>`;
+    else if (l.startsWith('>')) o += '<blockquote>' + inl(l.replace(/^>\s?/,'')) + '</blockquote>';
+    else if ((m = l.match(/^[-*] (\[ \] )?(.*)/))) o += '<ul><li>' + (m[1] ? '☐ ' : '') + inl(m[2]) + '</li></ul>';
+    else if (l.trim() === '---') o += '<hr>';
+    else if (l.trim()) o += '<p>' + inl(l) + '</p>';
+    i++;
+  }
+  return o;
+}
+
+async function init() {
+  const sc = await api('/api/scenarios');
+  $('#scn').innerHTML = sc.map(s => `<option value="${esc(s.id)}">${esc(s.name)} (${esc(s.jurisdiction)})</option>`).join('');
+  loadRuns();
+}
+async function loadRuns() {
+  const rs = await api('/api/runs');
+  $('#runs').innerHTML = rs.length ? rs.map(r =>
+    `<li><button data-id="${esc(r.run_id)}" aria-current="${r.run_id === cur}"><span>${esc(r.run_id)}</span><span class="pill ${r.status}">${r.status}</span></button></li>`).join('')
+    : '<li class="empty" style="padding:10px 0">No runs yet.</li>';
+  document.querySelectorAll('#runs button').forEach(b => b.onclick = () => select(b.dataset.id));
+}
+
+$('#go').onclick = async () => {
+  $('#msg').textContent = '';
+  const body = { provider: $('#prov').value, run_tests: $('#tests').checked };
+  const custom = $('#custom').value.trim();
+  if (custom) { try { body.scenario = JSON.parse(custom); } catch (e) { $('#msg').textContent = 'The custom scenario is not valid JSON.'; return; } }
+  else body.scenario_id = $('#scn').value;
+  $('#go').disabled = true;
+  try {
+    const r = await api('/api/runs', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(body) });
+    select(r.run_id);
+  } catch (e) { $('#msg').textContent = e.message; }
+  $('#go').disabled = false;
+};
+
+function select(id) { cur = id; tab = 'tasks'; last = null; poll(); loadRuns(); }
+
+async function poll() {
+  clearTimeout(timer);
+  if (!cur) return;
+  try {
+    last = await api('/api/runs/' + cur);
+    render();
+    if (last.status === 'RUNNING') timer = setTimeout(poll, 900);
+    else loadRuns();
+  } catch (e) {
+    $('#detail').innerHTML = '<div class="empty">Starting run…</div>';
+    timer = setTimeout(poll, 600);
+  }
+}
+
+function render() {
+  const r = last, t = r.totals;
+  const done = r.tasks.filter(x => x.state === 'APPROVED').length, n = r.tasks.length || 9;
+  const tabs = [['tasks','Pipeline'],['SOP.md','SOP'],['release_report.md','Release report'],['requirements_traceability.md','Requirements'],['transcripts','AI transcripts']];
+  $('#detail').innerHTML = `
+    <div class="head"><div><h2>${esc(r.scenario)}</h2><span style="color:var(--muted)">${esc(r.run_id)} · ${esc(r.provider)} (${esc(r.model)})</span></div>
+      <div><span class="pill ${r.status}">${r.status}</span> ${r.status === 'FAILED' ? '<button id="resume">Resume run</button>' : ''}</div></div>
+    <div class="bar" role="progressbar" aria-valuenow="${done}" aria-valuemax="${n}"><i style="width:${100*done/n}%"></i></div>
+    <div class="stats">
+      <div><span>Tasks approved</span><b>${done} of ${n}</b></div>
+      <div><span>Duration</span><b>${t.duration_s.toFixed(1)} s</b></div>
+      <div><span>Tokens</span><b>${(t.prompt_tokens + t.completion_tokens).toLocaleString()}</b></div>
+      <div><span>Estimated cost</span><b>$${t.cost.toFixed(4)}</b></div>
+    </div>
+    ${r.escalations.length ? `<div class="alert"><b>Needs human review.</b> ${r.escalations.map(e => esc(e.task_id) + ': ' + esc(e.reason.slice(0, 260))).join('<br>')}</div>` : ''}
+    <div class="tabs" role="tablist">${tabs.map(([k,l]) => `<button role="tab" aria-selected="${tab === k}" data-t="${k}">${l}</button>`).join('')}</div>
+    <div id="body"></div>`;
+  document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => { tab = b.dataset.t; render(); });
+  const rb = $('#resume');
+  if (rb) rb.onclick = async () => { try { await api('/api/runs/' + cur + '/resume', {method:'POST', body:'{}'}); poll(); } catch (e) { alert(e.message); } };
+  body();
+}
+
+async function body() {
+  const el = $('#body');
+  if (tab === 'tasks') {
+    const stages = {};
+    last.tasks.forEach(x => (stages[x.stage] = stages[x.stage] || []).push(x));
+    el.innerHTML = '<div class="flow">' + Object.keys(stages).sort((a,b) => a-b).map(s =>
+      `<div class="stage"><h3>Stage ${+s + 1}${stages[s].length > 1 ? ' (parallel)' : ''}</h3>` + stages[s].map(x =>
+        `<div class="task ${x.state}"><b>${esc(x.task_id)}</b><small>${esc(x.agent_id)}</small>
+         <span class="pill ${x.state}">${x.state}</span>
+         <small style="margin-top:6px">${x.attempts} ${x.attempts === 1 ? 'try' : 'tries'} · ${x.tokens} tokens</small>
+         ${x.errors.length ? `<small style="color:var(--bad)">${esc(x.errors[x.errors.length-1].slice(0, 200))}</small>` : ''}</div>`).join('') + '</div>').join('') + '</div>';
+    return;
+  }
+  el.innerHTML = '<div class="empty">Loading…</div>';
+  const id = cur, t = tab;
+  try {
+    if (t === 'transcripts') {
+      const rows = await api(`/api/runs/${id}/transcripts`);
+      if (id !== cur || t !== tab) return;
+      el.innerHTML = rows.length ? rows.map(r => `<details><summary>#${r.id} ${esc(r.task_id)} / ${esc(r.tag)} · ${r.prompt_tokens + r.completion_tokens} tokens${r.error ? ' · error' : ''}</summary>
+        <p><b>Prompt</b></p><pre>${esc(r.prompt)}</pre><p><b>Response</b></p><pre>${esc(r.response || r.error || '')}</pre></details>`).join('') : '<div class="empty">No model calls recorded.</div>';
+    } else {
+      const txt = await api(`/api/runs/${id}/file/${t}`);
+      if (id !== cur || t !== tab) return;
+      el.innerHTML = '<div class="doc">' + md(txt) + '</div>';
+    }
+  } catch (e) {
+    el.innerHTML = `<div class="empty">${esc(e.message)}${last.status === 'RUNNING' ? ' It appears once the pipeline reaches that step.' : ''}</div>`;
+  }
+}
+init();
+</script>
+</body>
+</html>

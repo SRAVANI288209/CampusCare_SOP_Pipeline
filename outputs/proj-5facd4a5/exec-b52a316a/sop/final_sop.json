@@ -1,0 +1,995 @@
+{
+  "title": "Mental Wellness Crisis Response SOP \u2014 CampusCare",
+  "version": "v2-RESTORED",
+  "validation_status": "VALIDATED",
+  "safety_notice": "DRAFT OPERATIONAL GUIDANCE. REQUIRES QUALIFIED HUMAN REVIEW. Synthetic scenario only. Not an emergency response service. AI-generated SOP content is not legal advice or clinical approval.",
+  "scenario": {
+    "scenario_id": "proj-5facd4a5",
+    "name": "CampusCare AI wellness crisis response",
+    "organisation_type": "Malla Reddy Engineering College for women",
+    "target_audience": "Residential advisors, wellbeing leads, and designated escalation responders",
+    "jurisdiction": "UNSPECIFIED",
+    "sop_scope": "Operational response guidance for synthetic student mental wellness scenarios. Excludes diagnosis or treatment.",
+    "roles": [
+      "Residential advisor",
+      "Wellbeing lead",
+      "Dean of students"
+    ],
+    "synthetic": true
+  },
+  "chapters": [
+    {
+      "id": "purpose_scope",
+      "title": "Purpose, Scope and Limitations",
+      "checklist": [
+        "Qualified reviewer sign-off recorded",
+        "Scope and exclusions communicated to staff",
+        "Jurisdiction recorded",
+        "Legal sources confirmed by counsel"
+      ],
+      "claims": [
+        {
+          "claim_id": "purpose_scope-C1",
+          "claim_text": "Define the purpose, scope and limits of this SOP for CampusCare AI wellness crisis response. It sets out operational steps for staff. It does not provide diagnosis or treatment guidance, is not legal advice or clinical approval, and is not an emergency response service.",
+          "claim_type": "guidance",
+          "requires_human_review": true,
+          "source_ids": [
+            "SRC-WHO-MHGAP",
+            "SRC-WHO-PREVENT"
+          ]
+        }
+      ],
+      "decision_table": [
+        {
+          "action": "Do not apply this SOP; refer to the designated human reviewer.",
+          "condition": "Situation falls outside the stated scope",
+          "escalate_to": "Wellbeing lead",
+          "human_decision_required": true,
+          "risk_level": "unknown"
+        },
+        {
+          "action": "Continue to the recognition procedure.",
+          "condition": "Situation is within the stated scope",
+          "escalate_to": "None",
+          "human_decision_required": false,
+          "risk_level": "low"
+        }
+      ],
+      "human_review_required": true,
+      "jurisdiction_placeholders": [
+        "[JURISDICTION-SPECIFIC LEGAL OBLIGATIONS: to be confirmed by counsel; none are asserted here]"
+      ],
+      "purpose": "Define the purpose, scope and limits of this SOP for CampusCare AI wellness crisis response. It sets out operational steps for staff. It does not provide diagnosis or treatment guidance, is not legal advice or clinical approval, and is not an emergency response service.",
+      "references": [
+        "SRC-WHO-MHGAP",
+        "SRC-WHO-PREVENT"
+      ],
+      "steps": [
+        {
+          "human_approval_required": true,
+          "owner": "Wellbeing lead",
+          "step": "Confirm the situations this SOP covers with the designated human reviewer."
+        },
+        {
+          "human_approval_required": true,
+          "owner": "Wellbeing lead",
+          "step": "Record the jurisdiction in which the SOP applies before first use."
+        },
+        {
+          "human_approval_required": false,
+          "owner": "Residential advisor",
+          "step": "Tell all staff that this SOP supports, and never replaces, professional judgement."
+        },
+        {
+          "human_approval_required": true,
+          "owner": "Dean of students",
+          "step": "Publish the SOP only after qualified human review is recorded."
+        }
+      ],
+      "citation_statuses": {
+        "SRC-WHO-MHGAP": "UNVERIFIED",
+        "SRC-WHO-PREVENT": "UNVERIFIED"
+      },
+      "has_unverified_citations": true
+    },
+    {
+      "id": "roles",
+      "title": "Roles and Responsibilities",
+      "checklist": [
+        "Each role has a named, trained holder",
+        "Backup holders identified for each role",
+        "Role boundaries communicated in writing"
+      ],
+      "claims": [
+        {
+          "claim_id": "roles-C1",
+          "claim_text": "Define who is responsible for each part of the procedure and where each role's boundaries lie.",
+          "claim_type": "guidance",
+          "requires_human_review": true,
+          "source_ids": [
+            "SRC-WHO-MHGAP"
+          ]
+        }
+      ],
+      "decision_table": [
+        {
+          "action": "Contact the named backup and inform the senior role holder.",
+          "condition": "A role holder is unavailable",
+          "escalate_to": "Dean of students",
+          "human_decision_required": true,
+          "risk_level": "unknown"
+        },
+        {
+          "action": "Hand the task to the next role in the escalation path.",
+          "condition": "Task exceeds a role's authority",
+          "escalate_to": "Wellbeing lead",
+          "human_decision_required": true,
+          "risk_level": "moderate"
+        }
+      ],
+      "human_review_required": true,
+      "jurisdiction_placeholders": [],
+      "purpose": "Define who is responsible for each part of the procedure and where each role's boundaries lie.",
+      "references": [
+        "SRC-WHO-MHGAP"
+      ],
+      "steps": [
+        {
+          "human_approval_required": false,
+          "owner": "Residential advisor",
+          "step": "Residential advisor reports concerns and records factual observations only."
+        },
+        {
+          "human_approval_required": true,
+          "owner": "Wellbeing lead",
+          "step": "Wellbeing lead reviews each report and decides the next procedural step."
+        },
+        {
+          "human_approval_required": true,
+          "owner": "Dean of students",
+          "step": "Dean of students holds final authority for high-risk escalation decisions."
+        },
+        {
+          "human_approval_required": true,
+          "owner": "Wellbeing lead",
+          "step": "No role may make clinical judgements unless separately qualified and authorised."
+        }
+      ],
+      "citation_statuses": {
+        "SRC-WHO-MHGAP": "UNVERIFIED"
+      },
+      "has_unverified_citations": true
+    },
+    {
+      "id": "recognition",
+      "title": "Recognising and Reporting Concerns",
+      "checklist": [
+        "Observation recorded in factual terms",
+        "Report made to the wellbeing lead",
+        "Emergency procedure followed where immediate danger was reported"
+      ],
+      "claims": [
+        {
+          "claim_id": "recognition-C1",
+          "claim_text": "Describe how staff notice, record and report wellbeing concerns using factual, non-judgemental language.",
+          "claim_type": "guidance",
+          "requires_human_review": true,
+          "source_ids": [
+            "SRC-WHO-MHGAP",
+            "SRC-WHO-PREVENT"
+          ]
+        }
+      ],
+      "decision_table": [
+        {
+          "action": "Follow the emergency procedure; the designated human responder decides whether to contact emergency services.",
+          "condition": "Immediate danger to life is reported or observed",
+          "escalate_to": "Dean of students",
+          "human_decision_required": true,
+          "risk_level": "high"
+        },
+        {
+          "action": "Record factual observations and notify the wellbeing lead.",
+          "condition": "Concern raised with no indication of immediate danger",
+          "escalate_to": "Wellbeing lead",
+          "human_decision_required": true,
+          "risk_level": "moderate"
+        },
+        {
+          "action": "Treat as urgent and escalate to the designated human responder.",
+          "condition": "Unclear whether the situation is urgent",
+          "escalate_to": "Dean of students",
+          "human_decision_required": true,
+          "risk_level": "unknown"
+        }
+      ],
+      "human_review_required": true,
+      "jurisdiction_placeholders": [],
+      "purpose": "Describe how staff notice, record and report wellbeing concerns using factual, non-judgemental language.",
+      "references": [
+        "SRC-WHO-MHGAP",
+        "SRC-WHO-PREVENT"
+      ],
+      "steps": [
+        {
+          "human_approval_required": false,
+          "owner": "Residential advisor",
+          "step": "Note what was seen or said, using the person's own words where possible."
+        },
+        {
+          "human_approval_required": false,
+          "owner": "Residential advisor",
+          "step": "Use organisation-approved wording when checking in with the person."
+        },
+        {
+          "human_approval_required": false,
+          "owner": "Residential advisor",
+          "step": "Report the concern to Wellbeing lead [PLACEHOLDER: timeframe to be defined by qualified reviewer]."
+        },
+        {
+          "human_approval_required": true,
+          "owner": "Residential advisor",
+          "step": "If anyone reports immediate danger, follow the organisation's emergency procedure and inform the designated human responder."
+        }
+      ],
+      "citation_statuses": {
+        "SRC-WHO-MHGAP": "UNVERIFIED",
+        "SRC-WHO-PREVENT": "UNVERIFIED"
+      },
+      "has_unverified_citations": true
+    },
+    {
+      "id": "triage",
+      "title": "Initial Triage and Risk-Level Decision Points",
+      "checklist": [
+        "Priority decision recorded with rationale",
+        "Uncertainty escalated, never resolved by assumption",
+        "A human decision-maker is named for every high-priority case"
+      ],
+      "claims": [
+        {
+          "claim_id": "triage-C1",
+          "claim_text": "Set out how a designated human reviewer assigns a procedural priority to a reported concern, with uncertainty always escalated.",
+          "claim_type": "guidance",
+          "requires_human_review": true,
+          "source_ids": [
+            "SRC-WHO-MHGAP",
+            "SRC-WHO-PREVENT",
+            "SRC-SAMHSA-CRISIS"
+          ]
+        }
+      ],
+      "decision_table": [
+        {
+          "action": "Schedule routine follow-up by the wellbeing lead.",
+          "condition": "Criteria indicate low priority",
+          "escalate_to": "None",
+          "human_decision_required": false,
+          "risk_level": "low"
+        },
+        {
+          "action": "Arrange follow-up and inform the senior role holder.",
+          "condition": "Criteria indicate moderate priority",
+          "escalate_to": "Dean of students",
+          "human_decision_required": true,
+          "risk_level": "moderate"
+        },
+        {
+          "action": "Escalate immediately to the senior role holder, who decides next steps.",
+          "condition": "Criteria indicate high priority",
+          "escalate_to": "Dean of students",
+          "human_decision_required": true,
+          "risk_level": "high"
+        },
+        {
+          "action": "Escalate to the senior role holder and a qualified reviewer.",
+          "condition": "Priority cannot be determined",
+          "escalate_to": "Dean of students",
+          "human_decision_required": true,
+          "risk_level": "unknown"
+        }
+      ],
+      "human_review_required": true,
+      "jurisdiction_placeholders": [],
+      "purpose": "Set out how a designated human reviewer assigns a procedural priority to a reported concern, with uncertainty always escalated.",
+      "references": [
+        "SRC-WHO-MHGAP",
+        "SRC-WHO-PREVENT",
+        "SRC-SAMHSA-CRISIS"
+      ],
+      "steps": [
+        {
+          "human_approval_required": false,
+          "owner": "Wellbeing lead",
+          "step": "The wellbeing lead reads the report in full."
+        },
+        {
+          "human_approval_required": true,
+          "owner": "Wellbeing lead",
+          "step": "Apply the organisation's approved priority criteria [PLACEHOLDER: criteria to be defined by a qualified clinical reviewer]."
+        },
+        {
+          "human_approval_required": false,
+          "owner": "Wellbeing lead",
+          "step": "Record the priority decision and its rationale."
+        },
+        {
+          "human_approval_required": true,
+          "owner": "Wellbeing lead",
+          "step": "Where the priority is uncertain, escalate to the next role and record the uncertainty."
+        }
+      ],
+      "citation_statuses": {
+        "SRC-WHO-MHGAP": "UNVERIFIED",
+        "SRC-WHO-PREVENT": "UNVERIFIED",
+        "SRC-SAMHSA-CRISIS": "UNVERIFIED"
+      },
+      "has_unverified_citations": true
+    },
+    {
+      "id": "escalation",
+      "title": "Escalation Pathways",
+      "checklist": [
+        "Contact details of each level kept current",
+        "Every escalation logged with the decision-maker",
+        "No automated tool contacts anyone"
+      ],
+      "claims": [
+        {
+          "claim_id": "escalation-C1",
+          "claim_text": "Define escalation pathways, who is contacted at each level, and who makes each decision.",
+          "claim_type": "guidance",
+          "requires_human_review": true,
+          "source_ids": [
+            "SRC-WHO-MHGAP",
+            "SRC-SAMHSA-CRISIS"
+          ]
+        }
+      ],
+      "decision_table": [
+        {
+          "action": "Move directly to Level 2.",
+          "condition": "Level 1 contact unavailable",
+          "escalate_to": "Wellbeing lead",
+          "human_decision_required": true,
+          "risk_level": "moderate"
+        },
+        {
+          "action": "Move directly to Level 3.",
+          "condition": "Level 2 contact unavailable",
+          "escalate_to": "Dean of students",
+          "human_decision_required": true,
+          "risk_level": "high"
+        },
+        {
+          "action": "Escalate one level higher and record the uncertainty.",
+          "condition": "Escalation outcome is unclear",
+          "escalate_to": "Dean of students",
+          "human_decision_required": true,
+          "risk_level": "unknown"
+        }
+      ],
+      "human_review_required": true,
+      "jurisdiction_placeholders": [
+        "[JURISDICTION-SPECIFIC LEGAL OBLIGATIONS: to be confirmed by counsel; none are asserted here]"
+      ],
+      "purpose": "Define escalation pathways, who is contacted at each level, and who makes each decision.",
+      "references": [
+        "SRC-WHO-MHGAP",
+        "SRC-SAMHSA-CRISIS"
+      ],
+      "steps": [
+        {
+          "step": "If a person may be in immediate danger: [CONFIRM acting_role] calls 112 immediately, without waiting for approval. A trained person stays with them or on the line, if safe. Mental health support line: Tele-MANAS 14416. Then inform [CONFIRM backup_role]. Outside working hours: [CONFIRM after_hours_cover]. After the person is safe, record time, actions and handover.",
+          "owner": "[CONFIRM acting_role]",
+          "human_approval_required": false
+        },
+        {
+          "human_approval_required": false,
+          "owner": "Residential advisor",
+          "step": "Level 1: Residential advisor to Wellbeing lead."
+        },
+        {
+          "human_approval_required": true,
+          "owner": "Wellbeing lead",
+          "step": "Level 2: Wellbeing lead to Dean of students."
+        },
+        {
+          "human_approval_required": true,
+          "owner": "Dean of students",
+          "step": "Level 3: the senior role holder involves external professionals or emergency services at their own decision."
+        },
+        {
+          "human_approval_required": false,
+          "owner": "Wellbeing lead",
+          "step": "Record each escalation, who decided and when."
+        }
+      ],
+      "citation_statuses": {
+        "SRC-WHO-MHGAP": "UNVERIFIED",
+        "SRC-SAMHSA-CRISIS": "UNVERIFIED"
+      },
+      "has_unverified_citations": true
+    },
+    {
+      "id": "handoff",
+      "title": "Documentation and Handoff",
+      "checklist": [
+        "Incident record complete",
+        "Receiving role acknowledged",
+        "Record stored securely",
+        "Open actions listed with owners"
+      ],
+      "claims": [
+        {
+          "claim_id": "handoff-C1",
+          "claim_text": "Describe documentation and handoff so that information passes between role holders completely and minimally.",
+          "claim_type": "guidance",
+          "requires_human_review": true,
+          "source_ids": [
+            "SRC-WHO-MHGAP"
+          ]
+        }
+      ],
+      "decision_table": [
+        {
+          "action": "Repeat the handoff and inform the senior role holder.",
+          "condition": "Receiving role does not acknowledge the handoff",
+          "escalate_to": "Dean of students",
+          "human_decision_required": true,
+          "risk_level": "moderate"
+        },
+        {
+          "action": "Share nothing further until the privacy decision-maker approves.",
+          "condition": "Unsure what information may be shared",
+          "escalate_to": "Wellbeing lead",
+          "human_decision_required": true,
+          "risk_level": "unknown"
+        }
+      ],
+      "human_review_required": true,
+      "jurisdiction_placeholders": [],
+      "purpose": "Describe documentation and handoff so that information passes between role holders completely and minimally.",
+      "references": [
+        "SRC-WHO-MHGAP"
+      ],
+      "steps": [
+        {
+          "human_approval_required": false,
+          "owner": "Wellbeing lead",
+          "step": "Complete the incident record using factual statements."
+        },
+        {
+          "human_approval_required": true,
+          "owner": "Wellbeing lead",
+          "step": "Share only the information the receiving role needs."
+        },
+        {
+          "human_approval_required": false,
+          "owner": "Wellbeing lead",
+          "step": "Confirm that the receiving role holder acknowledges the handoff."
+        },
+        {
+          "human_approval_required": false,
+          "owner": "Wellbeing lead",
+          "step": "File the record in the approved secure location."
+        }
+      ],
+      "citation_statuses": {
+        "SRC-WHO-MHGAP": "UNVERIFIED"
+      },
+      "has_unverified_citations": true
+    },
+    {
+      "id": "privacy",
+      "title": "Privacy and Confidentiality",
+      "checklist": [
+        "Access list reviewed",
+        "No sensitive data in external tools",
+        "Retention schedule confirmed by counsel"
+      ],
+      "claims": [
+        {
+          "claim_id": "privacy-C1",
+          "claim_text": "Protect confidentiality of people involved and limit access to those who need it.",
+          "claim_type": "guidance",
+          "requires_human_review": true,
+          "source_ids": [
+            "SRC-WHO-MHGAP",
+            "SRC-WHO-PREVENT"
+          ]
+        }
+      ],
+      "decision_table": [
+        {
+          "action": "Do not share until the designated authoriser confirms the legal basis.",
+          "condition": "Request to share information outside the team",
+          "escalate_to": "Wellbeing lead",
+          "human_decision_required": true,
+          "risk_level": "unknown"
+        },
+        {
+          "action": "Report to the privacy lead and review access.",
+          "condition": "Record accessed by an unlisted person",
+          "escalate_to": "Wellbeing lead",
+          "human_decision_required": true,
+          "risk_level": "moderate"
+        }
+      ],
+      "human_review_required": true,
+      "jurisdiction_placeholders": [
+        "[JURISDICTION-SPECIFIC LEGAL OBLIGATIONS: to be confirmed by counsel; none are asserted here]"
+      ],
+      "purpose": "Protect confidentiality of people involved and limit access to those who need it.",
+      "references": [
+        "SRC-WHO-MHGAP",
+        "SRC-WHO-PREVENT"
+      ],
+      "steps": [
+        {
+          "human_approval_required": true,
+          "owner": "Wellbeing lead",
+          "step": "Limit access to records to named role holders."
+        },
+        {
+          "human_approval_required": false,
+          "owner": "Residential advisor",
+          "step": "Never enter personal or sensitive information into external AI services."
+        },
+        {
+          "human_approval_required": true,
+          "owner": "Wellbeing lead",
+          "step": "Apply the organisation's retention schedule [PLACEHOLDER: retention period to be set per applicable law by counsel]."
+        }
+      ],
+      "citation_statuses": {
+        "SRC-WHO-MHGAP": "UNVERIFIED",
+        "SRC-WHO-PREVENT": "UNVERIFIED"
+      },
+      "has_unverified_citations": true
+    },
+    {
+      "id": "review",
+      "title": "Human Review, Training and Continuous Improvement",
+      "checklist": [
+        "Reviewer approval recorded",
+        "Training records up to date",
+        "Post-use review held",
+        "Review cycle scheduled"
+      ],
+      "claims": [
+        {
+          "claim_id": "review-C1",
+          "claim_text": "Ensure the SOP is reviewed by qualified humans, staff are trained and lessons are captured.",
+          "claim_type": "guidance",
+          "requires_human_review": true,
+          "source_ids": [
+            "SRC-WHO-MHGAP",
+            "SRC-WHO-PREVENT",
+            "SRC-SAMHSA-CRISIS"
+          ]
+        }
+      ],
+      "decision_table": [
+        {
+          "action": "Withdraw the instruction until a qualified reviewer clarifies it.",
+          "condition": "Review finds an unclear instruction",
+          "escalate_to": "Dean of students",
+          "human_decision_required": true,
+          "risk_level": "unknown"
+        },
+        {
+          "action": "Record the outcome and continue.",
+          "condition": "Review finds no issues",
+          "escalate_to": "None",
+          "human_decision_required": false,
+          "risk_level": "low"
+        }
+      ],
+      "human_review_required": true,
+      "jurisdiction_placeholders": [],
+      "purpose": "Ensure the SOP is reviewed by qualified humans, staff are trained and lessons are captured.",
+      "references": [
+        "SRC-WHO-MHGAP",
+        "SRC-WHO-PREVENT",
+        "SRC-SAMHSA-CRISIS"
+      ],
+      "steps": [
+        {
+          "human_approval_required": true,
+          "owner": "Dean of students",
+          "step": "A qualified reviewer approves each SOP version before use."
+        },
+        {
+          "human_approval_required": false,
+          "owner": "Wellbeing lead",
+          "step": "Train all role holders on the SOP and its limits."
+        },
+        {
+          "human_approval_required": true,
+          "owner": "Wellbeing lead",
+          "step": "Hold a structured review after every use of the escalation pathway."
+        },
+        {
+          "human_approval_required": true,
+          "owner": "Dean of students",
+          "step": "Review the whole SOP on a fixed cycle [PLACEHOLDER: cycle length to be set by the organisation]."
+        }
+      ],
+      "citation_statuses": {
+        "SRC-WHO-MHGAP": "UNVERIFIED",
+        "SRC-WHO-PREVENT": "UNVERIFIED",
+        "SRC-SAMHSA-CRISIS": "UNVERIFIED"
+      },
+      "has_unverified_citations": true
+    }
+  ],
+  "sources_list": [
+    {
+      "source_id": "SRC-WHO-MHGAP",
+      "organization": "World Health Organization",
+      "title": "mhGAP Intervention Guide for mental, neurological and substance use disorders in non-specialized health settings, Version 2.0",
+      "publication_year": "2016",
+      "publication_date": "2016",
+      "document_version": "Version 2.0",
+      "jurisdiction": "international",
+      "source_type": "guidance",
+      "provision": "TO_BE_CONFIRMED_BY_HUMAN_REVIEWER",
+      "suggested_provision": null,
+      "url": "https://www.who.int",
+      "url_is_landing_page": true,
+      "related_claims": [],
+      "status": "unverified",
+      "reviewer_name": null,
+      "verified_at": null,
+      "review_notes": null,
+      "discovered_by": "registry",
+      "legal_review_confirmed": false,
+      "legal_currency_notes": null,
+      "url_check_status": null,
+      "url_checked_at": null,
+      "notes": "Public health guidance, not law. Cite exact module/page after human verification.",
+      "flags": [
+        "UNVERIFIED: requires human verification before reliance",
+        "PROVISION_NOT_CONFIRMED: exact provision/page/paragraph missing",
+        "URL_IS_LANDING_PAGE: deep link to the exact document not recorded"
+      ]
+    },
+    {
+      "source_id": "SRC-WHO-PREVENT",
+      "organization": "World Health Organization",
+      "title": "Preventing suicide: a global imperative",
+      "publication_year": "2014",
+      "publication_date": "2014",
+      "document_version": null,
+      "jurisdiction": "international",
+      "source_type": "guidance",
+      "provision": "TO_BE_CONFIRMED_BY_HUMAN_REVIEWER",
+      "suggested_provision": null,
+      "url": "https://www.who.int",
+      "url_is_landing_page": true,
+      "related_claims": [],
+      "status": "unverified",
+      "reviewer_name": null,
+      "verified_at": null,
+      "review_notes": null,
+      "discovered_by": "registry",
+      "legal_review_confirmed": false,
+      "legal_currency_notes": null,
+      "url_check_status": null,
+      "url_checked_at": null,
+      "notes": "Public health report. Cite exact chapter/page after human verification.",
+      "flags": [
+        "UNVERIFIED: requires human verification before reliance",
+        "PROVISION_NOT_CONFIRMED: exact provision/page/paragraph missing",
+        "URL_IS_LANDING_PAGE: deep link to the exact document not recorded",
+        "VERSION_NOT_RECORDED: document version or edition not specified"
+      ]
+    },
+    {
+      "source_id": "SRC-SAMHSA-CRISIS",
+      "organization": "Substance Abuse and Mental Health Services Administration (SAMHSA)",
+      "title": "National Guidelines for Behavioral Health Crisis Care: Best Practice Toolkit",
+      "publication_year": "2020",
+      "publication_date": "2020",
+      "document_version": null,
+      "jurisdiction": "United States (illustrative best practice)",
+      "source_type": "guidance",
+      "provision": "TO_BE_CONFIRMED_BY_HUMAN_REVIEWER",
+      "suggested_provision": null,
+      "url": "https://www.samhsa.gov",
+      "url_is_landing_page": true,
+      "related_claims": [],
+      "status": "unverified",
+      "reviewer_name": null,
+      "verified_at": null,
+      "review_notes": null,
+      "discovered_by": "registry",
+      "legal_review_confirmed": false,
+      "legal_currency_notes": null,
+      "url_check_status": null,
+      "url_checked_at": null,
+      "notes": "US federal best-practice toolkit; not binding outside the US.",
+      "flags": [
+        "UNVERIFIED: requires human verification before reliance",
+        "PROVISION_NOT_CONFIRMED: exact provision/page/paragraph missing",
+        "URL_IS_LANDING_PAGE: deep link to the exact document not recorded",
+        "VERSION_NOT_RECORDED: document version or edition not specified"
+      ]
+    },
+    {
+      "source_id": "SRC-IN-MHCA2017",
+      "organization": "Government of India",
+      "title": "Mental Healthcare Act, 2017 (India)",
+      "publication_year": "2017",
+      "publication_date": "2017",
+      "document_version": null,
+      "jurisdiction": "India",
+      "source_type": "legal",
+      "provision": "TO_BE_CONFIRMED_BY_COUNSEL",
+      "suggested_provision": null,
+      "url": "https://www.indiacode.nic.in",
+      "url_is_landing_page": true,
+      "related_claims": [],
+      "status": "unverified",
+      "reviewer_name": null,
+      "verified_at": null,
+      "review_notes": null,
+      "discovered_by": "registry",
+      "legal_review_confirmed": false,
+      "legal_currency_notes": null,
+      "url_check_status": null,
+      "url_checked_at": null,
+      "notes": "Legal source. Applicability, currency/amendments, and specific sections must be confirmed by counsel. This pipeline does not state specific legal obligations.",
+      "flags": [
+        "UNVERIFIED: requires human verification before reliance",
+        "PROVISION_NOT_CONFIRMED: exact provision/page/paragraph missing",
+        "URL_IS_LANDING_PAGE: deep link to the exact document not recorded",
+        "VERSION_NOT_RECORDED: document version or edition not specified",
+        "LEGAL_REVIEW_REQUIRED: applicability, currency, amendments, and exact provision require human legal review"
+      ]
+    }
+  ],
+  "verification_history": [
+    {
+      "id": 9,
+      "execution_id": "exec-b52a316a",
+      "source_id": "SRC-WHO-MHGAP",
+      "previous_status": null,
+      "new_status": "unverified",
+      "changed_by": "registry",
+      "actor_type": "pipeline",
+      "reason": "Initial source registration (unverified pending human review)",
+      "provision": "TO_BE_CONFIRMED_BY_HUMAN_REVIEWER",
+      "url": "https://www.who.int",
+      "changed_at": "2026-12-22T14:39:33.879709+00:00"
+    },
+    {
+      "id": 10,
+      "execution_id": "exec-b52a316a",
+      "source_id": "SRC-WHO-PREVENT",
+      "previous_status": null,
+      "new_status": "unverified",
+      "changed_by": "registry",
+      "actor_type": "pipeline",
+      "reason": "Initial source registration (unverified pending human review)",
+      "provision": "TO_BE_CONFIRMED_BY_HUMAN_REVIEWER",
+      "url": "https://www.who.int",
+      "changed_at": "2026-12-22T14:39:33.879709+00:00"
+    },
+    {
+      "id": 11,
+      "execution_id": "exec-b52a316a",
+      "source_id": "SRC-SAMHSA-CRISIS",
+      "previous_status": null,
+      "new_status": "unverified",
+      "changed_by": "registry",
+      "actor_type": "pipeline",
+      "reason": "Initial source registration (unverified pending human review)",
+      "provision": "TO_BE_CONFIRMED_BY_HUMAN_REVIEWER",
+      "url": "https://www.samhsa.gov",
+      "changed_at": "2026-12-22T14:39:33.879709+00:00"
+    },
+    {
+      "id": 12,
+      "execution_id": "exec-b52a316a",
+      "source_id": "SRC-IN-MHCA2017",
+      "previous_status": null,
+      "new_status": "unverified",
+      "changed_by": "registry",
+      "actor_type": "pipeline",
+      "reason": "Initial source registration (unverified pending human review)",
+      "provision": "TO_BE_CONFIRMED_BY_COUNSEL",
+      "url": "https://www.indiacode.nic.in",
+      "changed_at": "2026-12-22T14:39:33.879709+00:00"
+    }
+  ],
+  "claim_traceability": [
+    {
+      "chapter_id": "purpose_scope",
+      "claim_id": "purpose_scope-C1",
+      "claim_text": "Define the purpose, scope and limits of this SOP for CampusCare AI wellness crisis response. It sets out operational steps for staff. It does not provide diagnosis or treatment guidance, is not legal advice or clinical approval, and is not an emergency response service.",
+      "claim_type": "guidance",
+      "source_ids": [
+        "SRC-WHO-MHGAP",
+        "SRC-WHO-PREVENT"
+      ],
+      "citation_statuses": {
+        "SRC-WHO-MHGAP": "UNVERIFIED",
+        "SRC-WHO-PREVENT": "UNVERIFIED"
+      },
+      "supported": true,
+      "requires_human_review": true,
+      "warnings": []
+    },
+    {
+      "chapter_id": "roles",
+      "claim_id": "roles-C1",
+      "claim_text": "Define who is responsible for each part of the procedure and where each role's boundaries lie.",
+      "claim_type": "guidance",
+      "source_ids": [
+        "SRC-WHO-MHGAP"
+      ],
+      "citation_statuses": {
+        "SRC-WHO-MHGAP": "UNVERIFIED"
+      },
+      "supported": true,
+      "requires_human_review": true,
+      "warnings": []
+    },
+    {
+      "chapter_id": "recognition",
+      "claim_id": "recognition-C1",
+      "claim_text": "Describe how staff notice, record and report wellbeing concerns using factual, non-judgemental language.",
+      "claim_type": "guidance",
+      "source_ids": [
+        "SRC-WHO-MHGAP",
+        "SRC-WHO-PREVENT"
+      ],
+      "citation_statuses": {
+        "SRC-WHO-MHGAP": "UNVERIFIED",
+        "SRC-WHO-PREVENT": "UNVERIFIED"
+      },
+      "supported": true,
+      "requires_human_review": true,
+      "warnings": []
+    },
+    {
+      "chapter_id": "triage",
+      "claim_id": "triage-C1",
+      "claim_text": "Set out how a designated human reviewer assigns a procedural priority to a reported concern, with uncertainty always escalated.",
+      "claim_type": "guidance",
+      "source_ids": [
+        "SRC-WHO-MHGAP",
+        "SRC-WHO-PREVENT",
+        "SRC-SAMHSA-CRISIS"
+      ],
+      "citation_statuses": {
+        "SRC-WHO-MHGAP": "UNVERIFIED",
+        "SRC-WHO-PREVENT": "UNVERIFIED",
+        "SRC-SAMHSA-CRISIS": "UNVERIFIED"
+      },
+      "supported": true,
+      "requires_human_review": true,
+      "warnings": []
+    },
+    {
+      "chapter_id": "escalation",
+      "claim_id": "escalation-C1",
+      "claim_text": "Define escalation pathways, who is contacted at each level, and who makes each decision.",
+      "claim_type": "guidance",
+      "source_ids": [
+        "SRC-WHO-MHGAP",
+        "SRC-SAMHSA-CRISIS"
+      ],
+      "citation_statuses": {
+        "SRC-WHO-MHGAP": "UNVERIFIED",
+        "SRC-SAMHSA-CRISIS": "UNVERIFIED"
+      },
+      "supported": true,
+      "requires_human_review": true,
+      "warnings": []
+    },
+    {
+      "chapter_id": "handoff",
+      "claim_id": "handoff-C1",
+      "claim_text": "Describe documentation and handoff so that information passes between role holders completely and minimally.",
+      "claim_type": "guidance",
+      "source_ids": [
+        "SRC-WHO-MHGAP"
+      ],
+      "citation_statuses": {
+        "SRC-WHO-MHGAP": "UNVERIFIED"
+      },
+      "supported": true,
+      "requires_human_review": true,
+      "warnings": []
+    },
+    {
+      "chapter_id": "privacy",
+      "claim_id": "privacy-C1",
+      "claim_text": "Protect confidentiality of people involved and limit access to those who need it.",
+      "claim_type": "guidance",
+      "source_ids": [
+        "SRC-WHO-MHGAP",
+        "SRC-WHO-PREVENT"
+      ],
+      "citation_statuses": {
+        "SRC-WHO-MHGAP": "UNVERIFIED",
+        "SRC-WHO-PREVENT": "UNVERIFIED"
+      },
+      "supported": true,
+      "requires_human_review": true,
+      "warnings": []
+    },
+    {
+      "chapter_id": "review",
+      "claim_id": "review-C1",
+      "claim_text": "Ensure the SOP is reviewed by qualified humans, staff are trained and lessons are captured.",
+      "claim_type": "guidance",
+      "source_ids": [
+        "SRC-WHO-MHGAP",
+        "SRC-WHO-PREVENT",
+        "SRC-SAMHSA-CRISIS"
+      ],
+      "citation_statuses": {
+        "SRC-WHO-MHGAP": "UNVERIFIED",
+        "SRC-WHO-PREVENT": "UNVERIFIED",
+        "SRC-SAMHSA-CRISIS": "UNVERIFIED"
+      },
+      "supported": true,
+      "requires_human_review": true,
+      "warnings": []
+    }
+  ],
+  "citation_warnings": [
+    "[purpose_scope] cites UNVERIFIED source 'SRC-WHO-MHGAP' (status=unverified): claims require human review before reliance",
+    "[purpose_scope] source 'SRC-WHO-MHGAP' uses a homepage/landing URL rather than a direct deep document URL",
+    "[purpose_scope] source 'SRC-WHO-MHGAP' lacks a confirmed exact provision, section, chapter, or page",
+    "[purpose_scope] cites UNVERIFIED source 'SRC-WHO-PREVENT' (status=unverified): claims require human review before reliance",
+    "[purpose_scope] source 'SRC-WHO-PREVENT' uses a homepage/landing URL rather than a direct deep document URL",
+    "[purpose_scope] source 'SRC-WHO-PREVENT' lacks a confirmed exact provision, section, chapter, or page",
+    "[roles] cites UNVERIFIED source 'SRC-WHO-MHGAP' (status=unverified): claims require human review before reliance",
+    "[roles] source 'SRC-WHO-MHGAP' uses a homepage/landing URL rather than a direct deep document URL",
+    "[roles] source 'SRC-WHO-MHGAP' lacks a confirmed exact provision, section, chapter, or page",
+    "[recognition] cites UNVERIFIED source 'SRC-WHO-MHGAP' (status=unverified): claims require human review before reliance",
+    "[recognition] source 'SRC-WHO-MHGAP' uses a homepage/landing URL rather than a direct deep document URL",
+    "[recognition] source 'SRC-WHO-MHGAP' lacks a confirmed exact provision, section, chapter, or page",
+    "[recognition] cites UNVERIFIED source 'SRC-WHO-PREVENT' (status=unverified): claims require human review before reliance",
+    "[recognition] source 'SRC-WHO-PREVENT' uses a homepage/landing URL rather than a direct deep document URL",
+    "[recognition] source 'SRC-WHO-PREVENT' lacks a confirmed exact provision, section, chapter, or page",
+    "[triage] cites UNVERIFIED source 'SRC-WHO-MHGAP' (status=unverified): claims require human review before reliance",
+    "[triage] source 'SRC-WHO-MHGAP' uses a homepage/landing URL rather than a direct deep document URL",
+    "[triage] source 'SRC-WHO-MHGAP' lacks a confirmed exact provision, section, chapter, or page",
+    "[triage] cites UNVERIFIED source 'SRC-WHO-PREVENT' (status=unverified): claims require human review before reliance",
+    "[triage] source 'SRC-WHO-PREVENT' uses a homepage/landing URL rather than a direct deep document URL",
+    "[triage] source 'SRC-WHO-PREVENT' lacks a confirmed exact provision, section, chapter, or page",
+    "[triage] cites UNVERIFIED source 'SRC-SAMHSA-CRISIS' (status=unverified): claims require human review before reliance",
+    "[triage] source 'SRC-SAMHSA-CRISIS' uses a homepage/landing URL rather than a direct deep document URL",
+    "[triage] source 'SRC-SAMHSA-CRISIS' lacks a confirmed exact provision, section, chapter, or page",
+    "[escalation] cites UNVERIFIED source 'SRC-WHO-MHGAP' (status=unverified): claims require human review before reliance",
+    "[escalation] source 'SRC-WHO-MHGAP' uses a homepage/landing URL rather than a direct deep document URL",
+    "[escalation] source 'SRC-WHO-MHGAP' lacks a confirmed exact provision, section, chapter, or page",
+    "[escalation] cites UNVERIFIED source 'SRC-SAMHSA-CRISIS' (status=unverified): claims require human review before reliance",
+    "[escalation] source 'SRC-SAMHSA-CRISIS' uses a homepage/landing URL rather than a direct deep document URL",
+    "[escalation] source 'SRC-SAMHSA-CRISIS' lacks a confirmed exact provision, section, chapter, or page",
+    "[handoff] cites UNVERIFIED source 'SRC-WHO-MHGAP' (status=unverified): claims require human review before reliance",
+    "[handoff] source 'SRC-WHO-MHGAP' uses a homepage/landing URL rather than a direct deep document URL",
+    "[handoff] source 'SRC-WHO-MHGAP' lacks a confirmed exact provision, section, chapter, or page",
+    "[privacy] cites UNVERIFIED source 'SRC-WHO-MHGAP' (status=unverified): claims require human review before reliance",
+    "[privacy] source 'SRC-WHO-MHGAP' uses a homepage/landing URL rather than a direct deep document URL",
+    "[privacy] source 'SRC-WHO-MHGAP' lacks a confirmed exact provision, section, chapter, or page",
+    "[privacy] cites UNVERIFIED source 'SRC-WHO-PREVENT' (status=unverified): claims require human review before reliance",
+    "[privacy] source 'SRC-WHO-PREVENT' uses a homepage/landing URL rather than a direct deep document URL",
+    "[privacy] source 'SRC-WHO-PREVENT' lacks a confirmed exact provision, section, chapter, or page",
+    "[review] cites UNVERIFIED source 'SRC-WHO-MHGAP' (status=unverified): claims require human review before reliance",
+    "[review] source 'SRC-WHO-MHGAP' uses a homepage/landing URL rather than a direct deep document URL",
+    "[review] source 'SRC-WHO-MHGAP' lacks a confirmed exact provision, section, chapter, or page",
+    "[review] cites UNVERIFIED source 'SRC-WHO-PREVENT' (status=unverified): claims require human review before reliance",
+    "[review] source 'SRC-WHO-PREVENT' uses a homepage/landing URL rather than a direct deep document URL",
+    "[review] source 'SRC-WHO-PREVENT' lacks a confirmed exact provision, section, chapter, or page",
+    "[review] cites UNVERIFIED source 'SRC-SAMHSA-CRISIS' (status=unverified): claims require human review before reliance",
+    "[review] source 'SRC-SAMHSA-CRISIS' uses a homepage/landing URL rather than a direct deep document URL",
+    "[review] source 'SRC-SAMHSA-CRISIS' lacks a confirmed exact provision, section, chapter, or page"
+  ]
+}

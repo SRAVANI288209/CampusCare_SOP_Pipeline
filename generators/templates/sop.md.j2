@@ -1,0 +1,48 @@
+# {{ title }}
+
+> **STATUS: DRAFT OPERATIONAL GUIDANCE. REQUIRES QUALIFIED HUMAN REVIEW.**
+> This document is generated for a **synthetic scenario**. It is not an emergency response service,
+> contains no diagnostic or treatment guidance, and **AI-generated SOP content is not legal advice or clinical approval**.
+> It does not assert jurisdiction-specific legal obligations.
+> If someone may be in immediate danger, follow your organisation's emergency procedure and local emergency arrangements.
+
+**Organisation (synthetic):** {{ scenario.name }}
+**Organisation type:** {{ scenario.organisation_type }}
+**Jurisdiction:** {{ scenario.jurisdiction }}
+**Roles:** {{ scenario.roles | join(", ") }}
+
+## Contents
+
+{% for ch in chapters %}
+{{ loop.index }}. {{ ch.title }}
+{% endfor %}
+
+---
+
+{% for rendered in rendered_chapters %}
+{{ rendered }}
+---
+
+{% endfor %}
+## Source register
+
+| ID | Title | Organisation | Date / Version | Jurisdiction | Type | Provision | URL | Status | Reviewer &amp; Date | Notes / Flags |
+|----|-------|--------------|----------------|--------------|------|-----------|-----|--------|---------------------|---------------|
+{% for s in sources_list %}
+| {{ s.source_id }} | {{ s.title }} | {{ s.organization }} | {{ s.publication_date or "N/A" }}{% if s.get("document_version") %} ({{ s.document_version }}){% endif %} | {{ s.get("jurisdiction") or "UNSPECIFIED" }} | {{ s.source_type }} | {{ s.provision }}{% if s.get("suggested_provision") %} [Suggested: {{ s.suggested_provision }}]{% endif %} | {{ s.url }}{% if s.get("url_is_landing_page") %} (landing/homepage only){% endif %} | {{ s.status | upper }} | {% if s.get("reviewer_name") %}{{ s.reviewer_name }} ({{ s.verified_at or "" }}){% else %}Not reviewed{% endif %} | {{ s.get("review_notes") or (s.get("flags") | join("; ")) or "None" }} |
+{% endfor %}
+
+Entries marked `UNVERIFIED` (`unverified`) must be confirmed by a human reviewer (exact provision, page and direct document URL) before any claim relies on them.
+
+## Source verification history
+
+{% set human_events = verification_history | rejectattr("actor_type", "equalto", "pipeline") | list %}
+{% if human_events %}
+| Timestamp | Source ID | From | To | Changed By | Actor | Reason |
+|-----------|-----------|------|----|------------|-------|--------|
+{% for h in human_events %}
+| {{ h.changed_at }} | {{ h.source_id }} | {{ h.previous_status or "-" }} | {{ h.new_status | upper }} | {{ h.changed_by }} | {{ h.actor_type }} | {{ h.reason }} |
+{% endfor %}
+{% else %}
+No human source verification decisions recorded yet.
+{% endif %}

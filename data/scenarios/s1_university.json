@@ -1,0 +1,10 @@
+{
+  "scenario_id": "s1-university",
+  "name": "Synthetic University Wellbeing Centre",
+  "synthetic": true,
+  "organisation_type": "University student wellbeing service",
+  "setting": "Campus counselling and residential life",
+  "jurisdiction": "UNSPECIFIED",
+  "roles": ["Residential advisor", "Wellbeing lead", "Dean of students"],
+  "description": "Fictional university used only to demonstrate SOP generation."
+}

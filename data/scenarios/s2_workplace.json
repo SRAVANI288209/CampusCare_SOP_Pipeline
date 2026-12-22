@@ -1,0 +1,10 @@
+{
+  "scenario_id": "s2-workplace",
+  "name": "Synthetic Co. People Team",
+  "synthetic": true,
+  "organisation_type": "Mid-sized employer HR wellbeing programme",
+  "setting": "Office and remote workforce",
+  "jurisdiction": "UNSPECIFIED",
+  "roles": ["Team manager", "HR wellbeing partner", "Head of People"],
+  "description": "Fictional company used only to demonstrate SOP generation."
+}
